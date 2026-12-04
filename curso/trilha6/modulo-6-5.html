@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>6.5 Hands-on ê¢â¬â Como Usar Cada Repo | Mestre em Contexto e Tokens</title>
+  <title>6.5 Hands-on — Como Usar Cada Repo | Mestre em Contexto e Tokens</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
@@ -47,45 +46,17 @@
     html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.25); }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.35); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
     .step-num { flex-shrink: 0; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -95,17 +66,17 @@
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ê°Å¸Â§Â </span>
+            <span class="text-2xl">🧠</span>
             <span class="font-bold text-lg hidden sm:inline">Contexto e Tokens</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-cctop" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Rotina</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Handoff</span></a>
-          <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">AvanêÂ§ado</span></a>
+          <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avançado</span></a>
           <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Exemplos</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-rose-400 bg-rose-500/10"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Expert</span></a>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
@@ -120,11 +91,11 @@
   <!-- BREADCRUMB -->
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-rose-400">InêÂ­cio</a>
+      <a href="../../index.html" class="hover:text-rose-400">Início</a>
       <span>/</span>
       <a href="index.html" class="hover:text-rose-400">Trilha 6</a>
       <span>/</span>
-      <span class="text-rose-400">MêÂ³dulo 6.5</span>
+      <span class="text-rose-400">Módulo 6.5</span>
     </div>
   </nav>
 
@@ -132,47 +103,47 @@
   <header class="bg-gradient-to-br from-rose-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center gap-2 mb-4">
-        <span class="inline-block px-3 py-1 bg-rose-500/20 text-rose-400 text-xs font-semibold rounded-full">MêâDULO 6.5</span>
+        <span class="inline-block px-3 py-1 bg-rose-500/20 text-rose-400 text-xs font-semibold rounded-full">MÓDULO 6.5</span>
         <span class="inline-block px-3 py-1 bg-rose-500/20 text-rose-400 text-xs font-semibold rounded-full">HANDS-ON</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ§ Hands-on ê¢â¬â Como Usar Cada Repo</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">O mêÂ³dulo 6.4 apresentou <em>o que</em> cada repo faz. Aqui vocêÂª aprende <em>como usar</em> ê¢â¬â prêÂ©-requisitos, comandos exatos, primeiro uso, como verificar que funcionou, e as pegadinhas que fazem as pessoas desistirem na metade.</p>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">🔧 Hands-on — Como Usar Cada Repo</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">O módulo 6.4 apresentou <em>o que</em> cada repo faz. Aqui você aprende <em>como usar</em> — pré-requisitos, comandos exatos, primeiro uso, como verificar que funcionou, e as pegadinhas que fazem as pessoas desistirem na metade.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">10</div><div class="text-xs text-neutral-400">Tutoriais</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">60</div><div class="text-xs text-neutral-400">Minutos</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">AvanêÂ§ado</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">Avançado</div><div class="text-xs text-neutral-400">Nível</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">Prático</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
     </div>
   </header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
-    <!-- COMO LER ESTE MêâDULO -->
+    <!-- COMO LER ESTE MÓDULO -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6">
-        <h2 class="text-lg font-bold text-rose-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ââ</span>Como ler este mêÂ³dulo</h2>
+        <h2 class="text-lg font-bold text-rose-400 mb-3 flex items-center"><span class="mr-2">📖</span>Como ler este módulo</h2>
         <p class="text-neutral-300 text-sm leading-relaxed mb-4">
           Cada repo segue o mesmo formato de 5 passos:
         </p>
         <div class="grid grid-cols-1 md:grid-cols-5 gap-2 text-xs">
-          <div class="bg-dark-700/50 rounded p-3 border-l-4 border-rose-500"><div class="font-bold text-rose-400">1. PrêÂ©-req</div><div class="text-neutral-400 mt-1">o que precisa antes</div></div>
+          <div class="bg-dark-700/50 rounded p-3 border-l-4 border-rose-500"><div class="font-bold text-rose-400">1. Pré-req</div><div class="text-neutral-400 mt-1">o que precisa antes</div></div>
           <div class="bg-dark-700/50 rounded p-3 border-l-4 border-rose-500"><div class="font-bold text-rose-400">2. Setup</div><div class="text-neutral-400 mt-1">comandos exatos</div></div>
           <div class="bg-dark-700/50 rounded p-3 border-l-4 border-rose-500"><div class="font-bold text-rose-400">3. Uso</div><div class="text-neutral-400 mt-1">primeiro comando real</div></div>
           <div class="bg-dark-700/50 rounded p-3 border-l-4 border-rose-500"><div class="font-bold text-rose-400">4. Verificar</div><div class="text-neutral-400 mt-1">como saber que funcionou</div></div>
-          <div class="bg-dark-700/50 rounded p-3 border-l-4 border-rose-500"><div class="font-bold text-rose-400">5. ê¢Å¡Â ê¯Â¸Â Pegadinha</div><div class="text-neutral-400 mt-1">erro comum</div></div>
+          <div class="bg-dark-700/50 rounded p-3 border-l-4 border-rose-500"><div class="font-bold text-rose-400">5. ⚠️ Pegadinha</div><div class="text-neutral-400 mt-1">erro comum</div></div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 1 ê¢â¬â RTK -->
+    <!-- REPO 1 — RTK -->
     <section id="rtk" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">1</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸Â¦â¬ RTK ê¢â¬â Rust Token Killer</h2>
-            <a href="https://github.com/rtk-ai/rtk" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/rtk-ai/rtk</a>
+            <h2 class="text-2xl font-bold">🦀 RTK — Rust Token Killer</h2>
+            <a href="https://github.com/rtk-ai/rtk" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/rtk-ai/rtk</a>
           </div>
         </div>
       </div>
@@ -182,8 +153,8 @@
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">macOS ou Linux com Homebrew. Se nêÂ£o tiver brew, baixe o binêÂ¡rio direto da pêÂ¡gina de <a href="https://github.com/rtk-ai/rtk/releases" target="_blank" class="text-sky-400 hover:text-sky-300">releases</a>.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">macOS ou Linux com Homebrew. Se não tiver brew, baixe o binário direto da página de <a href="https://github.com/rtk-ai/rtk/releases" target="_blank" class="text-sky-400 hover:text-sky-300">releases</a>.</p>
             </div>
           </div>
         </div>
@@ -198,7 +169,7 @@
 # opcional: alias permanente no shell
 echo "alias cargo='rtk cargo'" >> ~/.zshrc
 echo "alias pytest='rtk pytest'" >> ~/.zshrc</code></pre>
-              <p class="text-xs text-neutral-500">Sem alias, vocêÂª precisa prefixar <code class="text-rose-400">rtk</code> a cada comando. Com alias, vira transparente.</p>
+              <p class="text-xs text-neutral-500">Sem alias, você precisa prefixar <code class="text-rose-400">rtk</code> a cada comando. Com alias, vira transparente.</p>
             </div>
           </div>
         </div>
@@ -208,8 +179,8 @@ echo "alias pytest='rtk pytest'" >> ~/.zshrc</code></pre>
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">3</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300"># dentro do Claude Code, peêÂ§a:
-"Rode os testes do projeto e me mostre sêÂ³ os que falharam"
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300"># dentro do Claude Code, peça:
+"Rode os testes do projeto e me mostre só os que falharam"
 
 # Claude executa:
 rtk npm test</code></pre>
@@ -222,31 +193,31 @@ rtk npm test</code></pre>
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">SaêÂ­da do terminal vira compacta: sêÂ³ testes falhados + resumo. Se vocêÂª ver 200 linhas de "ê¢Åâ test passed", <strong>nêÂ£o funcionou</strong> ê¢â¬â verifique se o alias estêÂ¡ ativo.</p>
+              <p class="text-sm text-neutral-300">Saída do terminal vira compacta: só testes falhados + resumo. Se você ver 200 linhas de "✓ test passed", <strong>não funcionou</strong> — verifique se o alias está ativo.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">RTK filtra <em>stdout</em> mas nêÂ£o <em>stderr</em>. Se seu comando loga erro em stderr, ele passa direto. Use <code class="text-amber-400">rtk comando 2&gt;&amp;1</code> para capturar os dois.</p>
+              <p class="text-sm text-neutral-300">RTK filtra <em>stdout</em> mas não <em>stderr</em>. Se seu comando loga erro em stderr, ele passa direto. Use <code class="text-amber-400">rtk comando 2&gt;&amp;1</code> para capturar os dois.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 2 ê¢â¬â Context Mode -->
+    <!-- REPO 2 — Context Mode -->
     <section id="context-mode" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">2</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸âÂ¦ Context Mode</h2>
-            <a href="https://github.com/mksglu/context-mode" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/mksglu/context-mode</a>
+            <h2 class="text-2xl font-bold">📦 Context Mode</h2>
+            <a href="https://github.com/mksglu/context-mode" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/mksglu/context-mode</a>
           </div>
         </div>
       </div>
@@ -256,8 +227,8 @@ rtk npm test</code></pre>
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">Claude Code com suporte a marketplace de plugins (versêÂ£o recente). Teste com <code class="text-rose-400">claude --version</code>.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">Claude Code com suporte a marketplace de plugins (versão recente). Teste com <code class="text-rose-400">claude --version</code>.</p>
             </div>
           </div>
         </div>
@@ -267,11 +238,11 @@ rtk npm test</code></pre>
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">2</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Setup</h4>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-rose-400"># dentro de uma sessêÂ£o Claude Code
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-rose-400"># dentro de uma sessão Claude Code
 /plugin marketplace add mksglu/context-mode
 /plugin install context-mode@context-mode
 
-# verifique que estêÂ¡ ativo
+# verifique que está ativo
 /plugin list</code></pre>
             </div>
           </div>
@@ -282,12 +253,12 @@ rtk npm test</code></pre>
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">3</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">VocêÂª: "Research https://github.com/modelcontextprotocol/servers ê¢â¬â
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">Você: "Research https://github.com/modelcontextprotocol/servers —
        arquitetura, stack tech, contribuidores, issues abertas."
 
 [Claude usa MCPs pesados; Context Mode intercepta]
 
-VocêÂª: /context-mode:ctx-stats</code></pre>
+Você: /context-mode:ctx-stats</code></pre>
             </div>
           </div>
         </div>
@@ -297,31 +268,31 @@ VocêÂª: /context-mode:ctx-stats</code></pre>
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">O comando <code class="text-emerald-400">ctx-stats</code> mostra quantos tokens foram <em>interceptados vs. entregues</em>. ReduêÂ§êÂ£o &gt; 80% êÂ© o esperado.</p>
+              <p class="text-sm text-neutral-300">O comando <code class="text-emerald-400">ctx-stats</code> mostra quantos tokens foram <em>interceptados vs. entregues</em>. Redução &gt; 80% é o esperado.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">Se o MCP original nêÂ£o foi configurado direito, Context Mode nêÂ£o tem o que sandboxar. Confirme que MCPs alvo (Playwright, GitHub...) respondem via <code class="text-amber-400">claude mcp list</code>.</p>
+              <p class="text-sm text-neutral-300">Se o MCP original não foi configurado direito, Context Mode não tem o que sandboxar. Confirme que MCPs alvo (Playwright, GitHub...) respondem via <code class="text-amber-400">claude mcp list</code>.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 3 ê¢â¬â code-review-graph -->
+    <!-- REPO 3 — code-review-graph -->
     <section id="code-review-graph" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">3</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸ÅÂ³ code-review-graph</h2>
-            <a href="https://github.com/tirth8205/code-review-graph" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/tirth8205/code-review-graph</a>
+            <h2 class="text-2xl font-bold">🌳 code-review-graph</h2>
+            <a href="https://github.com/tirth8205/code-review-graph" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/tirth8205/code-review-graph</a>
           </div>
         </div>
       </div>
@@ -331,8 +302,8 @@ VocêÂª: /context-mode:ctx-stats</code></pre>
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">Python 3.9+. RepositêÂ³rio em estado estêÂ¡vel (idealmente pêÂ³s-commit). Linguagens suportadas via Tree-sitter: JS/TS, Python, Go, Rust, Java, C/C++.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">Python 3.9+. Repositório em estado estável (idealmente pós-commit). Linguagens suportadas via Tree-sitter: JS/TS, Python, Go, Rust, Java, C/C++.</p>
             </div>
           </div>
         </div>
@@ -349,7 +320,7 @@ code-review-graph install
 
 # indexa o repo (rode na raiz)
 code-review-graph build</code></pre>
-              <p class="text-xs text-neutral-500 mt-2">O build leva 1ê¢â¬â3 min em repos mêÂ©dios. Re-rode apêÂ³s mudanêÂ§as estruturais grandes.</p>
+              <p class="text-xs text-neutral-500 mt-2">O build leva 1–3 min em repos médios. Re-rode após mudanças estruturais grandes.</p>
             </div>
           </div>
         </div>
@@ -359,12 +330,12 @@ code-review-graph build</code></pre>
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">3</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">VocêÂª: "Build the code review graph for this project"
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">Você: "Build the code review graph for this project"
 Claude: [carrega o grafo]
 
-VocêÂª: "Quais arquivos sêÂ£o afetados se eu mudar
+Você: "Quais arquivos são afetados se eu mudar
        a assinatura de UserService.updateProfile?"
-Claude: [lêÂª apenas os 4 arquivos que chamam updateProfile]</code></pre>
+Claude: [lê apenas os 4 arquivos que chamam updateProfile]</code></pre>
             </div>
           </div>
         </div>
@@ -374,31 +345,31 @@ Claude: [lêÂª apenas os 4 arquivos que chamam updateProfile]</code></pre>
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">Claude menciona arquivos especêÂ­ficos <em>antes</em> de lêÂª-los, e lêÂª sêÂ³ alguns ê¢â¬â nêÂ£o tenta explorar o repo inteiro via Glob.</p>
+              <p class="text-sm text-neutral-300">Claude menciona arquivos específicos <em>antes</em> de lê-los, e lê só alguns — não tenta explorar o repo inteiro via Glob.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">O grafo êÂ© estêÂ¡tico ê¢â¬â nêÂ£o atualiza automaticamente. Depois de refatoraêÂ§êÂ£o grande, rode <code class="text-amber-400">code-review-graph build</code> de novo ou o Claude vai apontar para arquivos que nêÂ£o existem mais.</p>
+              <p class="text-sm text-neutral-300">O grafo é estático — não atualiza automaticamente. Depois de refatoração grande, rode <code class="text-amber-400">code-review-graph build</code> de novo ou o Claude vai apontar para arquivos que não existem mais.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 4 ê¢â¬â Token Savior -->
+    <!-- REPO 4 — Token Savior -->
     <section id="token-savior" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">4</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸âÂ¾ Token Savior</h2>
-            <a href="https://github.com/Mibayy/token-savior" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/Mibayy/token-savior</a>
+            <h2 class="text-2xl font-bold">💾 Token Savior</h2>
+            <a href="https://github.com/Mibayy/token-savior" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/Mibayy/token-savior</a>
           </div>
         </div>
       </div>
@@ -408,8 +379,8 @@ Claude: [lêÂª apenas os 4 arquivos que chamam updateProfile]</code></pre>
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300"><code class="text-rose-400">uv</code> instalado ê¢â¬â instalador Python ultrarrêÂ¡pido da Astral.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300"><code class="text-rose-400">uv</code> instalado — instalador Python ultrarrápido da Astral.</p>
               <pre class="bg-dark-900 rounded-lg p-3 text-xs overflow-x-auto mt-2"><code class="text-rose-400">curl -LsSf https://astral.sh/uv/install.sh | sh</code></pre>
             </div>
           </div>
@@ -438,13 +409,13 @@ Claude: [lêÂª apenas os 4 arquivos que chamam updateProfile]</code></pre>
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">3</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">VocêÂª: "Find the definition of processPayment function"
-Claude: [usa symbol search do Token Savior ê¢â¬â
-         nêÂ£o lêÂª o arquivo inteiro]
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">Você: "Find the definition of processPayment function"
+Claude: [usa symbol search do Token Savior —
+         não lê o arquivo inteiro]
 
-# sessêÂ£o seguinte (apêÂ³s /clear ou reinicializaêÂ§êÂ£o)
-VocêÂª: "Lembra do processPayment que analisamos?"
-Claude: [recupera da memêÂ³ria persistente]</code></pre>
+# sessão seguinte (após /clear ou reinicialização)
+Você: "Lembra do processPayment que analisamos?"
+Claude: [recupera da memória persistente]</code></pre>
             </div>
           </div>
         </div>
@@ -454,31 +425,31 @@ Claude: [recupera da memêÂ³ria persistente]</code></pre>
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">Claude devolve recortes cirêÂºrgicos (sêÂ³ a funêÂ§êÂ£o, nêÂ£o o arquivo). Em <code class="text-emerald-400">claude mcp list</code> o servidor aparece com status ativo.</p>
+              <p class="text-sm text-neutral-300">Claude devolve recortes cirúrgicos (só a função, não o arquivo). Em <code class="text-emerald-400">claude mcp list</code> o servidor aparece com status ativo.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">As 69 tools entram no contexto <em>por definiêÂ§êÂ£o</em> ê¢â¬â custando ~2ê¢â¬â3k tokens sêÂ³ de schema. Vale se vocêÂª usa bastante; nêÂ£o vale se sêÂ³ queria uma dessas features.</p>
+              <p class="text-sm text-neutral-300">As 69 tools entram no contexto <em>por definição</em> — custando ~2–3k tokens só de schema. Vale se você usa bastante; não vale se só queria uma dessas features.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 5 ê¢â¬â Caveman -->
+    <!-- REPO 5 — Caveman -->
     <section id="caveman" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">5</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸ÂªÂ¨ Caveman Claude</h2>
-            <a href="https://github.com/JuliusBrussee/caveman" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/JuliusBrussee/caveman</a>
+            <h2 class="text-2xl font-bold">🪨 Caveman Claude</h2>
+            <a href="https://github.com/JuliusBrussee/caveman" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/JuliusBrussee/caveman</a>
           </div>
         </div>
       </div>
@@ -488,8 +459,8 @@ Claude: [recupera da memêÂ³ria persistente]</code></pre>
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">Claude Code com suporte a plugins marketplace. Nada de Python/Node ê¢â¬â êÂ© uma skill pura.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">Claude Code com suporte a plugins marketplace. Nada de Python/Node — é uma skill pura.</p>
             </div>
           </div>
         </div>
@@ -510,14 +481,14 @@ claude plugin install caveman@caveman</code></pre>
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">3</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
-              <p class="text-sm text-neutral-300 mb-2">Ative a skill (comando do plugin) e peêÂ§a qualquer coisa têÂ©cnica:</p>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">VocêÂª: "Por que meu componente React re-renderiza?"
+              <p class="text-sm text-neutral-300 mb-2">Ative a skill (comando do plugin) e peça qualquer coisa técnica:</p>
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">Você: "Por que meu componente React re-renderiza?"
 
-Claude normal: "A razêÂ£o pela qual seu componente estêÂ¡
-sofrendo re-renderizaêÂ§êÂµes êÂ© provavelmente porque vocêÂª
-estêÂ¡ criando uma nova referêÂªncia de objeto a cada
-render. Quando vocêÂª passa um objeto inline como prop,
-o React interpreta isso como uma mudanêÂ§a..."
+Claude normal: "A razão pela qual seu componente está
+sofrendo re-renderizações é provavelmente porque você
+está criando uma nova referência de objeto a cada
+render. Quando você passa um objeto inline como prop,
+o React interpreta isso como uma mudança..."
 
 Claude caveman: "Novo ref cada render. Inline obj prop
 = novo ref = re-render. Wrap em useMemo."</code></pre>
@@ -530,31 +501,31 @@ Claude caveman: "Novo ref cada render. Inline obj prop
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">Zero adjetivos. Zero "Claro! Vou te explicar...". Zero preêÂ¢mbulo. Se a primeira palavra for "Claro" ou "Certamente", nêÂ£o ativou.</p>
+              <p class="text-sm text-neutral-300">Zero adjetivos. Zero "Claro! Vou te explicar...". Zero preâmbulo. Se a primeira palavra for "Claro" ou "Certamente", não ativou.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">Em tutoriais didêÂ¡ticos o caveman fica <em>seco demais</em>. Quando estiver explicando conceito novo para um time, desative temporariamente.</p>
+              <p class="text-sm text-neutral-300">Em tutoriais didáticos o caveman fica <em>seco demais</em>. Quando estiver explicando conceito novo para um time, desative temporariamente.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 6 ê¢â¬â claude-token-efficient -->
+    <!-- REPO 6 — claude-token-efficient -->
     <section id="claude-token-efficient" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">6</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸âÂ claude-token-efficient</h2>
-            <a href="https://github.com/drona23/claude-token-efficient" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/drona23/claude-token-efficient</a>
+            <h2 class="text-2xl font-bold">📝 claude-token-efficient</h2>
+            <a href="https://github.com/drona23/claude-token-efficient" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/drona23/claude-token-efficient</a>
           </div>
         </div>
       </div>
@@ -564,8 +535,8 @@ Claude caveman: "Novo ref cada render. Inline obj prop
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">Se vocêÂª jêÂ¡ tem uma <code class="text-rose-400">CLAUDE.md</code> no projeto, <strong>faêÂ§a backup antes</strong>. O comando abaixo sobrescreve.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">Se você já tem uma <code class="text-rose-400">CLAUDE.md</code> no projeto, <strong>faça backup antes</strong>. O comando abaixo sobrescreve.</p>
             </div>
           </div>
         </div>
@@ -594,7 +565,7 @@ cat CLAUDE.md.bak >> CLAUDE.md</code></pre>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
               <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300"># dentro do Claude Code
-/clear   # recomeêÂ§a a sessêÂ£o para carregar nova CLAUDE.md
+/clear   # recomeça a sessão para carregar nova CLAUDE.md
 
 # pede algo com resposta tipicamente longa
 "Revise este componente e aponte problemas"</code></pre>
@@ -607,31 +578,31 @@ cat CLAUDE.md.bak >> CLAUDE.md</code></pre>
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">Resposta de revisêÂ£o vem em ~30 palavras em vez de 120. Sem preêÂ¢mbulo "aqui estêÂ¡ o que encontrei...".</p>
+              <p class="text-sm text-neutral-300">Resposta de revisão vem em ~30 palavras em vez de 120. Sem preâmbulo "aqui está o que encontrei...".</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">Sobrescrever a CLAUDE.md existente apaga contexto <em>especêÂ­fico do projeto</em> (convenêÂ§êÂµes, arquitetura). Sempre mescle.</p>
+              <p class="text-sm text-neutral-300">Sobrescrever a CLAUDE.md existente apaga contexto <em>específico do projeto</em> (convenções, arquitetura). Sempre mescle.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 7 ê¢â¬â token-optimizer-mcp -->
+    <!-- REPO 7 — token-optimizer-mcp -->
     <section id="token-optimizer-mcp" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">7</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê¢Å¡Â¡ token-optimizer-mcp</h2>
-            <a href="https://github.com/ooples/token-optimizer-mcp" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/ooples/token-optimizer-mcp</a>
+            <h2 class="text-2xl font-bold">⚡ token-optimizer-mcp</h2>
+            <a href="https://github.com/ooples/token-optimizer-mcp" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/ooples/token-optimizer-mcp</a>
           </div>
         </div>
       </div>
@@ -641,8 +612,8 @@ cat CLAUDE.md.bak >> CLAUDE.md</code></pre>
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">Node 18+ e npm. EspaêÂ§o em disco para cache (~100MB para sessêÂµes longas).</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">Node 18+ e npm. Espaço em disco para cache (~100MB para sessões longas).</p>
             </div>
           </div>
         </div>
@@ -668,10 +639,10 @@ claude mcp add token-optimizer -- node /caminho/completo/dist/server.js</code></
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">3</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">VocêÂª: "Busque issues abertas no repo X com label 'bug'"
-Claude: [chama tool GitHub ê¢â¬â resultado grande]
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">Você: "Busque issues abertas no repo X com label 'bug'"
+Claude: [chama tool GitHub — resultado grande]
 
-VocêÂª: "Mesma busca, mas com label 'enhancement'"
+Você: "Mesma busca, mas com label 'enhancement'"
 Claude: [chama tool GitHub; segunda chamada
          com argumentos similares vem do cache]</code></pre>
             </div>
@@ -683,31 +654,31 @@ Claude: [chama tool GitHub; segunda chamada
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">Segunda chamada de tool idêÂªntica ou similar volta em &lt; 100ms. Logs do MCP mostram "cache hit".</p>
+              <p class="text-sm text-neutral-300">Segunda chamada de tool idêntica ou similar volta em &lt; 100ms. Logs do MCP mostram "cache hit".</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">Cache pode servir resposta desatualizada (ex: issue jêÂ¡ foi fechada). Configure TTL curto em tools volêÂ¡teis.</p>
+              <p class="text-sm text-neutral-300">Cache pode servir resposta desatualizada (ex: issue já foi fechada). Configure TTL curto em tools voláteis.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 8 ê¢â¬â claude-token-optimizer -->
+    <!-- REPO 8 — claude-token-optimizer -->
     <section id="claude-token-optimizer" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">8</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ claude-token-optimizer</h2>
-            <a href="https://github.com/nadimtuhin/claude-token-optimizer" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/nadimtuhin/claude-token-optimizer</a>
+            <h2 class="text-2xl font-bold">🎯 claude-token-optimizer</h2>
+            <a href="https://github.com/nadimtuhin/claude-token-optimizer" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/nadimtuhin/claude-token-optimizer</a>
           </div>
         </div>
       </div>
@@ -717,8 +688,8 @@ Claude: [chama tool GitHub; segunda chamada
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">Projeto com documentaêÂ§êÂ£o inflada: CLAUDE.md &gt; 200 linhas, mêÂºltiplos READMEs, pasta <code class="text-rose-400">/docs</code> grande.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">Projeto com documentação inflada: CLAUDE.md &gt; 200 linhas, múltiplos READMEs, pasta <code class="text-rose-400">/docs</code> grande.</p>
             </div>
           </div>
         </div>
@@ -730,7 +701,7 @@ Claude: [chama tool GitHub; segunda chamada
               <h4 class="font-semibold text-rose-400 mb-2">Setup</h4>
               <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-rose-400"># na raiz do projeto
 curl -fsSL https://raw.githubusercontent.com/nadimtuhin/claude-token-optimizer/main/init.sh | bash</code></pre>
-              <p class="text-xs text-neutral-500 mt-2">O script reorganiza: 4 arquivos essenciais (~800 tokens) sempre carregam; o resto vira "carregêÂ¡vel sob demanda".</p>
+              <p class="text-xs text-neutral-500 mt-2">O script reorganiza: 4 arquivos essenciais (~800 tokens) sempre carregam; o resto vira "carregável sob demanda".</p>
             </div>
           </div>
         </div>
@@ -758,31 +729,31 @@ curl -fsSL https://raw.githubusercontent.com/nadimtuhin/claude-token-optimizer/m
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">ComparaêÂ§êÂ£o do <code class="text-emerald-400">/context</code> antes/depois mostra queda grande em "project memory". Docs antigas continuam disponêÂ­veis (Claude pede quando precisar).</p>
+              <p class="text-sm text-neutral-300">Comparação do <code class="text-emerald-400">/context</code> antes/depois mostra queda grande em "project memory". Docs antigas continuam disponíveis (Claude pede quando precisar).</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">Rode <code class="text-amber-400">git diff</code> depois para ver o que o script mudou. Algumas reorganizaêÂ§êÂµes podem quebrar links internos nas docs.</p>
+              <p class="text-sm text-neutral-300">Rode <code class="text-amber-400">git diff</code> depois para ver o que o script mudou. Algumas reorganizações podem quebrar links internos nas docs.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 9 ê¢â¬â ghost token-optimizer -->
+    <!-- REPO 9 — ghost token-optimizer -->
     <section id="ghost-optimizer" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">9</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸âÂ» token-optimizer (ghost tokens)</h2>
-            <a href="https://github.com/alexgreensh/token-optimizer" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/alexgreensh/token-optimizer</a>
+            <h2 class="text-2xl font-bold">👻 token-optimizer (ghost tokens)</h2>
+            <a href="https://github.com/alexgreensh/token-optimizer" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/alexgreensh/token-optimizer</a>
           </div>
         </div>
       </div>
@@ -792,8 +763,8 @@ curl -fsSL https://raw.githubusercontent.com/nadimtuhin/claude-token-optimizer/m
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
-              <p class="text-sm text-neutral-300">SessêÂ£o com <strong>histêÂ³rico significativo</strong> ê¢â¬â idealmente pêÂ³s-<code class="text-rose-400">/compact</code>. Ghost tokens aparecem sêÂ³ em contexto maduro.</p>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
+              <p class="text-sm text-neutral-300">Sessão com <strong>histórico significativo</strong> — idealmente pós-<code class="text-rose-400">/compact</code>. Ghost tokens aparecem só em contexto maduro.</p>
             </div>
           </div>
         </div>
@@ -818,7 +789,7 @@ curl -fsSL https://raw.githubusercontent.com/nadimtuhin/claude-token-optimizer/m
               <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-rose-400"># auditoria completa (6 agentes em paralelo)
 /token-optimizer
 
-# ou check rêÂ¡pido via Python
+# ou check rápido via Python
 python3 measure.py quick
 
 # dashboard live
@@ -832,31 +803,31 @@ open http://localhost:24842</code></pre>
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">Dashboard mostra ghost tokens identificados com recomendaêÂ§êÂµes <em>especêÂ­ficas</em> (ex: "skill X estêÂ¡ carregada mas nêÂ£o foi usada em 30 turnos ê¢â¬â desabilite").</p>
+              <p class="text-sm text-neutral-300">Dashboard mostra ghost tokens identificados com recomendações <em>específicas</em> (ex: "skill X está carregada mas não foi usada em 30 turnos — desabilite").</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">Rodar em sessêÂ£o curta (&lt; 10 turnos) dêÂ¡ falso positivo. Use depois que o contexto estiver "denso" (~40% da janela).</p>
+              <p class="text-sm text-neutral-300">Rodar em sessão curta (&lt; 10 turnos) dá falso positivo. Use depois que o contexto estiver "denso" (~40% da janela).</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- REPO 10 ê¢â¬â claude-context -->
+    <!-- REPO 10 — claude-context -->
     <section id="claude-context" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl step-num">10</span>
         <div class="flex-1">
           <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-2xl font-bold">ê°Å¸âÂ claude-context (Zilliz)</h2>
-            <a href="https://github.com/zilliztech/claude-context" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">ê¢â â github.com/zilliztech/claude-context</a>
+            <h2 class="text-2xl font-bold">🔍 claude-context (Zilliz)</h2>
+            <a href="https://github.com/zilliztech/claude-context" target="_blank" class="text-sm text-sky-400 hover:text-sky-300 font-mono">↗ github.com/zilliztech/claude-context</a>
           </div>
         </div>
       </div>
@@ -866,11 +837,11 @@ open http://localhost:24842</code></pre>
           <div class="flex items-start gap-3">
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">1</span>
             <div class="flex-1">
-              <h4 class="font-semibold text-rose-400 mb-2">PrêÂ©-requisito</h4>
+              <h4 class="font-semibold text-rose-400 mb-2">Pré-requisito</h4>
               <ul class="text-sm text-neutral-300 space-y-1">
-                <li>ê¢â¬Â¢ Node.js 20 ou 22 (23 nêÂ£o funciona no momento)</li>
-                <li>ê¢â¬Â¢ Conta Zilliz Cloud (free tier suporta ~1M vetores)</li>
-                <li>ê¢â¬Â¢ Chave OpenAI (para gerar embeddings ê¢â¬â custo baixo)</li>
+                <li>• Node.js 20 ou 22 (23 não funciona no momento)</li>
+                <li>• Conta Zilliz Cloud (free tier suporta ~1M vetores)</li>
+                <li>• Chave OpenAI (para gerar embeddings — custo baixo)</li>
               </ul>
             </div>
           </div>
@@ -897,14 +868,14 @@ claude mcp list</code></pre>
             <span class="w-7 h-7 rounded-full bg-rose-500/20 text-rose-400 text-sm font-bold flex items-center justify-center shrink-0">3</span>
             <div class="flex-1">
               <h4 class="font-semibold text-rose-400 mb-2">Primeiro uso</h4>
-              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">VocêÂª: "Index this codebase"
-Claude: [indexa ê¢â¬â pode levar 5ê¢â¬â20 min em repo grande]
+              <pre class="bg-dark-900 rounded-lg p-4 text-sm overflow-x-auto"><code class="text-neutral-300">Você: "Index this codebase"
+Claude: [indexa — pode levar 5–20 min em repo grande]
 
-VocêÂª: "Find functions that handle user authentication"
+Você: "Find functions that handle user authentication"
 Claude: [retorna 5 arquivos relevantes por similaridade
-         semêÂ¢ntica, nêÂ£o por grep literal]
+         semântica, não por grep literal]
 
-VocêÂª: "Find code related to rate limiting"
+Você: "Find code related to rate limiting"
 Claude: [encontra middleware mesmo que nunca use
          exatamente a palavra 'rate limit']</code></pre>
             </div>
@@ -916,17 +887,17 @@ Claude: [encontra middleware mesmo que nunca use
             <span class="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">4</span>
             <div class="flex-1">
               <h4 class="font-semibold text-emerald-400 mb-2">Como saber que funcionou</h4>
-              <p class="text-sm text-neutral-300">Claude encontra cêÂ³digo relevante mesmo sem a palavra exata ê¢â¬â êÂ© o sinal de que a busca semêÂ¢ntica estêÂ¡ ativa (e nêÂ£o sêÂ³ keyword matching).</p>
+              <p class="text-sm text-neutral-300">Claude encontra código relevante mesmo sem a palavra exata — é o sinal de que a busca semântica está ativa (e não só keyword matching).</p>
             </div>
           </div>
         </div>
 
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
           <div class="flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">ê¢Å¡Â ê¯Â¸Â</span>
+            <span class="w-7 h-7 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center shrink-0">⚠️</span>
             <div class="flex-1">
               <h4 class="font-semibold text-amber-400 mb-2">Pegadinha comum</h4>
-              <p class="text-sm text-neutral-300">Custo de embeddings OpenAI nêÂ£o êÂ© zero. Indexar 1M linhas = ~US$ 2ê¢â¬â5. Para repos enormes, considere modelos locais (config avanêÂ§ada no README).</p>
+              <p class="text-sm text-neutral-300">Custo de embeddings OpenAI não é zero. Indexar 1M linhas = ~US$ 2–5. Para repos enormes, considere modelos locais (config avançada no README).</p>
             </div>
           </div>
         </div>
@@ -936,29 +907,29 @@ Claude: [encontra middleware mesmo que nunca use
     <!-- CHECKLIST FINAL -->
     <section class="mb-16">
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-8">
-        <h2 class="text-xl font-bold text-primary mb-4 flex items-center"><span class="mr-2">ê¢Åâ¦</span>Checklist antes de sair do mêÂ³dulo</h2>
+        <h2 class="text-xl font-bold text-primary mb-4 flex items-center"><span class="mr-2">✅</span>Checklist antes de sair do módulo</h2>
         <ul class="space-y-2 text-sm text-neutral-300">
-          <li class="flex items-start gap-3"><span class="text-primary">ê¢âÂ¡</span><span>Rodei <code class="text-primary">/context</code> em uma sessêÂ£o fresca e anotei o baseline</span></li>
-          <li class="flex items-start gap-3"><span class="text-primary">ê¢âÂ¡</span><span>Identifiquei meu <strong>gargalo principal</strong> (terminal? MCPs? output? docs?)</span></li>
-          <li class="flex items-start gap-3"><span class="text-primary">ê¢âÂ¡</span><span>Escolhi 2 repos que atacam esse gargalo (nêÂ£o 10)</span></li>
-          <li class="flex items-start gap-3"><span class="text-primary">ê¢âÂ¡</span><span>Instalei o primeiro seguindo os 5 passos</span></li>
-          <li class="flex items-start gap-3"><span class="text-primary">ê¢âÂ¡</span><span>Confirmei que funcionou (passo 4 de cada tutorial)</span></li>
-          <li class="flex items-start gap-3"><span class="text-primary">ê¢âÂ¡</span><span>Medi o ganho com novo <code class="text-primary">/context</code> e comparei</span></li>
+          <li class="flex items-start gap-3"><span class="text-primary">□</span><span>Rodei <code class="text-primary">/context</code> em uma sessão fresca e anotei o baseline</span></li>
+          <li class="flex items-start gap-3"><span class="text-primary">□</span><span>Identifiquei meu <strong>gargalo principal</strong> (terminal? MCPs? output? docs?)</span></li>
+          <li class="flex items-start gap-3"><span class="text-primary">□</span><span>Escolhi 2 repos que atacam esse gargalo (não 10)</span></li>
+          <li class="flex items-start gap-3"><span class="text-primary">□</span><span>Instalei o primeiro seguindo os 5 passos</span></li>
+          <li class="flex items-start gap-3"><span class="text-primary">□</span><span>Confirmei que funcionou (passo 4 de cada tutorial)</span></li>
+          <li class="flex items-start gap-3"><span class="text-primary">□</span><span>Medi o ganho com novo <code class="text-primary">/context</code> e comparei</span></li>
         </ul>
       </div>
     </section>
 
     <!-- NAVEGACAO -->
     <div class="flex flex-col sm:flex-row gap-4 mt-12">
-      <a href="modulo-6-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â MêÂ³dulo 6.4</a>
-      <a href="index.html" class="flex-1 text-center px-6 py-3 bg-rose-600 text-white rounded-lg font-semibold hover:bg-rose-500 transition-colors">Voltar para Trilha 6 ê¢â â</a>
+      <a href="modulo-6-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo 6.4</a>
+      <a href="index.html" class="flex-1 text-center px-6 py-3 bg-rose-600 text-white rounded-lg font-semibold hover:bg-rose-500 transition-colors">Voltar para Trilha 6 →</a>
     </div>
 
   </main>
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>ê°Å¸Â§Â  Mestre em Contexto e Tokens ê¢â¬â ARCKHÉ AI ê¢â¬Â¢ 2026</p>
+      <p>🧠 Mestre em Contexto e Tokens — ARCKHÉ AI.CLUB • 2026</p>
     </div>
   </footer>
 

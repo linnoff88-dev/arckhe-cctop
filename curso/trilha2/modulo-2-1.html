@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2.1 Abra Toda SessêÂ£o com um Plano | Mestre em Contexto e Tokens</title>
+  <title>2.1 Abra Toda Sessão com um Plano | Mestre em Contexto e Tokens</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
@@ -47,44 +46,16 @@
     html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.25); }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.35); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -94,17 +65,17 @@
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ê°Å¸Â§Â </span>
+            <span class="text-2xl">🧠</span>
             <span class="font-bold text-lg hidden sm:inline">Contexto e Tokens</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-cctop" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Rotina</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Handoff</span></a>
-          <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">AvanêÂ§ado</span></a>
+          <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avançado</span></a>
           <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Exemplos</span></a>
           <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Expert</span></a>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
@@ -119,25 +90,25 @@
   <!-- BREADCRUMB -->
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-blue-400">InêÂ­cio</a>
+      <a href="../../index.html" class="hover:text-blue-400">Início</a>
       <span>/</span>
       <a href="index.html" class="hover:text-blue-400">Trilha 2</a>
       <span>/</span>
-      <span class="text-blue-400">MêÂ³dulo 2.1</span>
+      <span class="text-blue-400">Módulo 2.1</span>
     </div>
   </nav>
 
   <!-- HEADER -->
   <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.1</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸ââ¹ Abra Toda SessêÂ£o com um Plano</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">Dois minutos de plano poupam trinta de retrabalho. Este mêÂ³dulo te dêÂ¡ o ritual de abertura: plan mode, template copiêÂ¡vel, e o jeito certo de revisar antes de aprovar.</p>
+      <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.1</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">📋 Abra Toda Sessão com um Plano</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">Dois minutos de plano poupam trinta de retrabalho. Este módulo te dá o ritual de abertura: plan mode, template copiável, e o jeito certo de revisar antes de aprovar.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">30</div><div class="text-xs text-neutral-400">Minutos</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Básico</div><div class="text-xs text-neutral-400">Nível</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Prática</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
     </div>
   </header>
@@ -148,11 +119,11 @@
     <section id="topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Plan mode oficial</h2>
+        <h2 class="text-2xl font-bold">🎯 Plan mode oficial</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        O Claude Code tem um <strong class="text-blue-400">modo plano nativo</strong>. Ativado, o Claude sêÂ³ tem acesso a ferramentas de leitura ê¢â¬â ele pode investigar, mas nêÂ£o tocar em arquivo. A saêÂ­da êÂ© um plano estruturado que vocêÂª revisa antes de liberar a execuêÂ§êÂ£o.
+        O Claude Code tem um <strong class="text-blue-400">modo plano nativo</strong>. Ativado, o Claude só tem acesso a ferramentas de leitura — ele pode investigar, mas não tocar em arquivo. A saída é um plano estruturado que você revisa antes de liberar a execução.
       </p>
 
       <!-- Formas de entrar -->
@@ -161,51 +132,51 @@
         <div class="space-y-4">
           <div class="bg-dark-700/50 rounded-lg p-5 border-l-4 border-blue-500">
             <div class="flex items-center gap-3 mb-2">
-              <span class="text-2xl">ê¢ÅÂ¨ê¯Â¸Â</span>
-              <div class="font-semibold text-blue-400">OpêÂ§êÂ£o A ê¢â¬â Atalho <code class="bg-dark-900 px-2 py-0.5 rounded text-blue-400">Shift+Tab</code></div>
+              <span class="text-2xl">⌨️</span>
+              <div class="font-semibold text-blue-400">Opção A — Atalho <code class="bg-dark-900 px-2 py-0.5 rounded text-blue-400">Shift+Tab</code></div>
             </div>
-            <p class="text-sm text-neutral-400 mb-3">Cicla pelos 3 modos disponêÂ­veis:</p>
+            <p class="text-sm text-neutral-400 mb-3">Cicla pelos 3 modos disponíveis:</p>
             <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
               <span class="px-3 py-1.5 bg-dark-900 rounded text-neutral-300">default</span>
-              <span class="text-neutral-500">ê¢â â</span>
+              <span class="text-neutral-500">→</span>
               <span class="px-3 py-1.5 bg-dark-900 rounded text-emerald-400">accept edits</span>
-              <span class="text-neutral-500">ê¢â â</span>
+              <span class="text-neutral-500">→</span>
               <span class="px-3 py-1.5 bg-blue-500/20 rounded text-blue-400 font-semibold">plan mode</span>
-              <span class="text-neutral-500">ê¢â â</span>
+              <span class="text-neutral-500">→</span>
               <span class="text-neutral-500">(ciclo)</span>
             </div>
           </div>
 
           <div class="bg-dark-700/50 rounded-lg p-5 border-l-4 border-blue-500">
             <div class="flex items-center gap-3 mb-2">
-              <span class="text-2xl">ê°Å¸âÂ</span>
-              <div class="font-semibold text-blue-400">OpêÂ§êÂ£o B ê¢â¬â Comando <code class="bg-dark-900 px-2 py-0.5 rounded text-blue-400">/plan [descriêÂ§êÂ£o]</code></div>
+              <span class="text-2xl">📝</span>
+              <div class="font-semibold text-blue-400">Opção B — Comando <code class="bg-dark-900 px-2 py-0.5 rounded text-blue-400">/plan [descrição]</code></div>
             </div>
             <p class="text-sm text-neutral-400">Entra direto com o objetivo embutido. Ex.: <code class="bg-dark-900 px-2 py-0.5 rounded text-blue-400">/plan adicionar auth JWT ao endpoint /login</code>.</p>
           </div>
         </div>
       </div>
 
-      <!-- Tools disponêÂ­veis -->
+      <!-- Tools disponíveis -->
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸ââ</span>O que Claude pode (e nêÂ£o pode) fazer em plan mode</h3>
+        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🔒</span>O que Claude pode (e não pode) fazer em plan mode</h3>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <h4 class="text-sm font-semibold text-emerald-400 mb-2">ê¢Åâ Permitido (read-only)</h4>
+            <h4 class="text-sm font-semibold text-emerald-400 mb-2">✓ Permitido (read-only)</h4>
             <ul class="text-sm text-neutral-300 space-y-1.5">
-              <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span><code class="text-emerald-400">Read</code> ê¢â¬â ler arquivos</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span><code class="text-emerald-400">Grep</code> ê¢â¬â buscar no cêÂ³digo</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span><code class="text-emerald-400">Glob</code> ê¢â¬â listar arquivos</span></li>
-              <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span><code class="text-emerald-400">WebFetch</code> / <code class="text-emerald-400">WebSearch</code></span></li>
+              <li class="flex items-start gap-2"><span class="text-emerald-400">•</span><span><code class="text-emerald-400">Read</code> — ler arquivos</span></li>
+              <li class="flex items-start gap-2"><span class="text-emerald-400">•</span><span><code class="text-emerald-400">Grep</code> — buscar no código</span></li>
+              <li class="flex items-start gap-2"><span class="text-emerald-400">•</span><span><code class="text-emerald-400">Glob</code> — listar arquivos</span></li>
+              <li class="flex items-start gap-2"><span class="text-emerald-400">•</span><span><code class="text-emerald-400">WebFetch</code> / <code class="text-emerald-400">WebSearch</code></span></li>
             </ul>
           </div>
           <div>
-            <h4 class="text-sm font-semibold text-red-400 mb-2">ê¢Åâ Bloqueado</h4>
+            <h4 class="text-sm font-semibold text-red-400 mb-2">✗ Bloqueado</h4>
             <ul class="text-sm text-neutral-300 space-y-1.5">
-              <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><code class="text-red-400">Edit</code> / <code class="text-red-400">Write</code> ê¢â¬â modificar arquivos</span></li>
-              <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><code class="text-red-400">Bash</code> destrutivo</span></li>
-              <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>MCPs que modificam estado externo</span></li>
-              <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Qualquer side-effect nêÂ£o reversêÂ­vel</span></li>
+              <li class="flex items-start gap-2"><span class="text-red-400">•</span><span><code class="text-red-400">Edit</code> / <code class="text-red-400">Write</code> — modificar arquivos</span></li>
+              <li class="flex items-start gap-2"><span class="text-red-400">•</span><span><code class="text-red-400">Bash</code> destrutivo</span></li>
+              <li class="flex items-start gap-2"><span class="text-red-400">•</span><span>MCPs que modificam estado externo</span></li>
+              <li class="flex items-start gap-2"><span class="text-red-400">•</span><span>Qualquer side-effect não reversível</span></li>
             </ul>
           </div>
         </div>
@@ -213,9 +184,9 @@
 
       <!-- Dica -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span>Por que isso êÂ© importante</h3>
+        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span>Por que isso é importante</h3>
         <p class="text-neutral-300 text-sm leading-relaxed">
-          A restriêÂ§êÂ£o nêÂ£o êÂ© limitaêÂ§êÂ£o ê¢â¬â êÂ© <strong>guard-rail</strong>. O Claude nêÂ£o consegue "pular direto para cêÂ³digo" mesmo que queira. Ele investiga, monta plano, apresenta. VocêÂª aprova conscientemente. êâ° o contrêÂ¡rio de "executa e vêÂª no que dêÂ¡".
+          A restrição não é limitação — é <strong>guard-rail</strong>. O Claude não consegue "pular direto para código" mesmo que queira. Ele investiga, monta plano, apresenta. Você aprova conscientemente. É o contrário de "executa e vê no que dá".
         </p>
       </div>
     </section>
@@ -224,23 +195,23 @@
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ Template de abertura de sessêÂ£o</h2>
+        <h2 class="text-2xl font-bold">📝 Template de abertura de sessão</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Este êÂ© o <strong class="text-blue-400">prompt que vocêÂª cola toda vez</strong> que abre uma sessêÂ£o nova para um trabalho nêÂ£o-trivial. Quatro linhas. Estrutura fixa. Preenche os placeholders.
+        Este é o <strong class="text-blue-400">prompt que você cola toda vez</strong> que abre uma sessão nova para um trabalho não-trivial. Quatro linhas. Estrutura fixa. Preenche os placeholders.
       </p>
 
       <!-- Prompt pronto -->
       <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
         <div class="bg-blue-900/30 px-4 py-2 border-b border-blue-500/30 flex items-center justify-between">
-          <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Prompt copiêÂ¡vel</span>
+          <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Prompt copiável</span>
           <span class="text-xs text-neutral-500 font-mono">template de abertura</span>
         </div>
         <pre class="p-5 text-sm text-neutral-200 leading-relaxed overflow-x-auto"><code>Vamos trabalhar em modo planejamento.
 Objetivo: [X]
 Contexto: [repo / arquivos relevantes]
-Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 passos.</code></pre>
+Antes de tocar em código, me proponha um plano em no máximo 5 passos.</code></pre>
       </div>
 
       <!-- Exemplo preenchido -->
@@ -249,8 +220,8 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
         <div class="bg-dark-900 rounded-lg p-5 font-mono text-sm text-neutral-200 leading-relaxed border border-dark-700">
           <div class="text-blue-400">Vamos trabalhar em modo planejamento.</div>
           <div class="text-neutral-300 mt-2">Objetivo: <span class="text-emerald-400">adicionar rate limiting no endpoint /api/login</span></div>
-          <div class="text-neutral-300 mt-1">Contexto: <span class="text-emerald-400">src/api/auth/*, usar Redis que jêÂ¡ estêÂ¡ em docker-compose.yml</span></div>
-          <div class="text-neutral-300 mt-2">Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 passos.</div>
+          <div class="text-neutral-300 mt-1">Contexto: <span class="text-emerald-400">src/api/auth/*, usar Redis que já está em docker-compose.yml</span></div>
+          <div class="text-neutral-300 mt-2">Antes de tocar em código, me proponha um plano em no máximo 5 passos.</div>
         </div>
       </div>
 
@@ -259,31 +230,31 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
         <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wider mb-5">Anatomia das 4 linhas</h3>
         <div class="space-y-3">
           <div class="flex items-start gap-4 bg-dark-700/50 rounded-lg p-4 border-l-4 border-blue-500">
-            <span class="text-xl">ê°Å¸Å½âºê¯Â¸Â</span>
+            <span class="text-xl">🎛️</span>
             <div>
-              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 1 ê¢â¬â Declara o modo</div>
-              <div class="text-xs text-neutral-400">ReforêÂ§a plan mode textualmente mesmo se jêÂ¡ ativado pelo atalho. Claude fica "no pêÂ©" da regra.</div>
+              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 1 — Declara o modo</div>
+              <div class="text-xs text-neutral-400">Reforça plan mode textualmente mesmo se já ativado pelo atalho. Claude fica "no pé" da regra.</div>
             </div>
           </div>
           <div class="flex items-start gap-4 bg-dark-700/50 rounded-lg p-4 border-l-4 border-blue-500">
-            <span class="text-xl">ê°Å¸Å½Â¯</span>
+            <span class="text-xl">🎯</span>
             <div>
-              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 2 ê¢â¬â Objetivo êÂºnico</div>
-              <div class="text-xs text-neutral-400">Uma coisa sêÂ³, especêÂ­fica. Se tem "e", provavelmente sêÂ£o duas sessêÂµes.</div>
+              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 2 — Objetivo único</div>
+              <div class="text-xs text-neutral-400">Uma coisa só, específica. Se tem "e", provavelmente são duas sessões.</div>
             </div>
           </div>
           <div class="flex items-start gap-4 bg-dark-700/50 rounded-lg p-4 border-l-4 border-blue-500">
-            <span class="text-xl">ê°Å¸âÂ</span>
+            <span class="text-xl">📍</span>
             <div>
-              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 3 ê¢â¬â Contexto pontual</div>
+              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 3 — Contexto pontual</div>
               <div class="text-xs text-neutral-400">Indica onde olhar sem despejar 20 arquivos. Claude abre por demanda.</div>
             </div>
           </div>
           <div class="flex items-start gap-4 bg-dark-700/50 rounded-lg p-4 border-l-4 border-blue-500">
-            <span class="text-xl">ê°Å¸âÂ</span>
+            <span class="text-xl">📐</span>
             <div>
-              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 4 ê¢â¬â RestriêÂ§êÂ£o de tamanho</div>
-              <div class="text-xs text-neutral-400">"MêÂ¡ximo 5 passos" forêÂ§a enxugamento. Sem isso, planos viram tratados.</div>
+              <div class="font-semibold text-blue-400 text-sm mb-1">Linha 4 — Restrição de tamanho</div>
+              <div class="text-xs text-neutral-400">"Máximo 5 passos" força enxugamento. Sem isso, planos viram tratados.</div>
             </div>
           </div>
         </div>
@@ -291,9 +262,9 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
 
       <!-- Dica -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢ÂÂ±ê¯Â¸Â</span>Vale os 30 segundos</h3>
+        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">⏱️</span>Vale os 30 segundos</h3>
         <p class="text-neutral-300 text-sm leading-relaxed">
-          Copiar-colar e preencher leva meio minuto. Depois desse meio minuto vocêÂª tem um plano avaliado, sem surpresas. Vs. "comeêÂ§ar direto": 5 minutos atêÂ© perceber que o modelo entendeu errado.
+          Copiar-colar e preencher leva meio minuto. Depois desse meio minuto você tem um plano avaliado, sem surpresas. Vs. "começar direto": 5 minutos até perceber que o modelo entendeu errado.
         </p>
       </div>
     </section>
@@ -302,26 +273,26 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
     <section id="topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ Como bom plano evita retrabalho</h2>
+        <h2 class="text-2xl font-bold">🔍 Como bom plano evita retrabalho</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Retrabalho êÂ© o maior sumidouro de tokens. Um plano revisado antes de executar captura <strong class="text-blue-400">80% dos erros</strong> que iriam aparecer depois, num estêÂ¡gio onde corrigir custa ~0 tokens.
+        Retrabalho é o maior sumidouro de tokens. Um plano revisado antes de executar captura <strong class="text-blue-400">80% dos erros</strong> que iriam aparecer depois, num estágio onde corrigir custa ~0 tokens.
       </p>
 
-      <!-- ComparaêÂ§êÂ£o visual -->
+      <!-- Comparação visual -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-          <h4 class="font-bold text-red-400 mb-4">ê¢ÂÅ Sem plano ê¢â¬â "faêÂ§a tudo"</h4>
+          <h4 class="font-bold text-red-400 mb-4">❌ Sem plano — "faça tudo"</h4>
           <div class="space-y-3 text-sm">
             <div class="bg-dark-800/50 rounded-lg p-3">
-              <div class="text-xs text-neutral-500 mb-1">VocêÂª:</div>
+              <div class="text-xs text-neutral-500 mb-1">Você:</div>
               <div class="text-neutral-300">"implementa cache para os endpoints /api/*"</div>
             </div>
-            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">ê¢â â</span><span>Claude escolhe Redis (vocêÂª queria in-memory)</span></div>
-            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">ê¢â â</span><span>Aplica em /api/metrics (vocêÂª nêÂ£o queria)</span></div>
-            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">ê¢â â</span><span>TTL fixo de 60s (vocêÂª queria config)</span></div>
-            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">ê¢â â</span><span>15 turnos depois, metade refeita</span></div>
+            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">→</span><span>Claude escolhe Redis (você queria in-memory)</span></div>
+            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">→</span><span>Aplica em /api/metrics (você não queria)</span></div>
+            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">→</span><span>TTL fixo de 60s (você queria config)</span></div>
+            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-red-400">→</span><span>15 turnos depois, metade refeita</span></div>
             <div class="pt-3 border-t border-red-500/30 text-center">
               <div class="text-xs text-neutral-500">Custo real</div>
               <div class="text-2xl font-bold text-red-400">~US$ 3,80</div>
@@ -330,15 +301,15 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
         </div>
 
         <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-          <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Com plano ê¢â¬â 3 passos claros</h4>
+          <h4 class="font-bold text-emerald-400 mb-4">✓ Com plano — 3 passos claros</h4>
           <div class="space-y-3 text-sm">
             <div class="bg-dark-800/50 rounded-lg p-3">
               <div class="text-xs text-neutral-500 mb-1">Plano proposto:</div>
-              <div class="text-neutral-300 text-xs">1. middleware in-memory com TTL config<br>2. aplicar em /api/products e /api/users<br>3. nêÂ£o tocar em /api/metrics</div>
+              <div class="text-neutral-300 text-xs">1. middleware in-memory com TTL config<br>2. aplicar em /api/products e /api/users<br>3. não tocar em /api/metrics</div>
             </div>
-            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-emerald-400">ê¢â â</span><span>VocêÂª corrige antes: "TTL via env, nêÂ£o config file"</span></div>
-            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-emerald-400">ê¢â â</span><span>Aprova e executa em 3 turnos</span></div>
-            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-emerald-400">ê¢â â</span><span>Zero retrabalho</span></div>
+            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-emerald-400">→</span><span>Você corrige antes: "TTL via env, não config file"</span></div>
+            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-emerald-400">→</span><span>Aprova e executa em 3 turnos</span></div>
+            <div class="text-xs text-neutral-400 flex items-center gap-2"><span class="text-emerald-400">→</span><span>Zero retrabalho</span></div>
             <div class="pt-3 border-t border-emerald-500/30 text-center">
               <div class="text-xs text-neutral-500">Custo real</div>
               <div class="text-2xl font-bold text-emerald-400">~US$ 0,60</div>
@@ -350,7 +321,7 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
       <!-- Economia -->
       <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6 text-center">
         <div class="text-sm text-blue-400 font-semibold mb-1">Economia com plano</div>
-        <div class="text-5xl font-bold text-blue-400 mb-2">~6êâ</div>
+        <div class="text-5xl font-bold text-blue-400 mb-2">~6×</div>
         <p class="text-neutral-300 text-sm">no mesmo trabalho. Dois minutos de planejamento valem a conta.</p>
       </div>
 
@@ -360,19 +331,19 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
         <div class="space-y-3">
           <div class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3">
             <span class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-            <div class="text-sm"><strong class="text-blue-400">Escopo inflado</strong><span class="text-neutral-400"> ê¢â¬â Claude decide tocar em mais arquivos que necessêÂ¡rio. Plano mostra o mapa, vocêÂª poda.</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Escopo inflado</strong><span class="text-neutral-400"> — Claude decide tocar em mais arquivos que necessário. Plano mostra o mapa, você poda.</span></div>
           </div>
           <div class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3">
             <span class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-            <div class="text-sm"><strong class="text-blue-400">Escolha têÂ©cnica errada</strong><span class="text-neutral-400"> ê¢â¬â Redis vs in-memory, bcrypt vs argon2. No plano dêÂ¡ para alinhar; depois êÂ© refactor.</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Escolha técnica errada</strong><span class="text-neutral-400"> — Redis vs in-memory, bcrypt vs argon2. No plano dá para alinhar; depois é refactor.</span></div>
           </div>
           <div class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3">
             <span class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-            <div class="text-sm"><strong class="text-blue-400">SuposiêÂ§êÂ£o nêÂ£o declarada</strong><span class="text-neutral-400"> ê¢â¬â "Assumi que vocêÂªs usam Zod". Se nêÂ£o usam, descobriu antes de codar.</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Suposição não declarada</strong><span class="text-neutral-400"> — "Assumi que vocês usam Zod". Se não usam, descobriu antes de codar.</span></div>
           </div>
           <div class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3">
             <span class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-            <div class="text-sm"><strong class="text-blue-400">Ordem ruim</strong><span class="text-neutral-400"> ê¢â¬â Testes antes da implementaêÂ§êÂ£o? Migration antes do model? Plano deixa visêÂ­vel.</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Ordem ruim</strong><span class="text-neutral-400"> — Testes antes da implementação? Migration antes do model? Plano deixa visível.</span></div>
           </div>
         </div>
       </div>
@@ -382,47 +353,47 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
     <section id="topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¡ Perguntar primeiro, executar depois</h2>
+        <h2 class="text-2xl font-bold">💡 Perguntar primeiro, executar depois</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Um plano que diz <strong class="text-blue-400">"nêÂ£o sei X, me explica?"</strong> êÂ© melhor que um plano confiante que chuta. Plan mode incentiva isso porque Claude tem tools de leitura ê¢â¬â ele consegue ir atêÂ© onde o cêÂ³digo permite antes de admitir limite.
+        Um plano que diz <strong class="text-blue-400">"não sei X, me explica?"</strong> é melhor que um plano confiante que chuta. Plan mode incentiva isso porque Claude tem tools de leitura — ele consegue ir até onde o código permite antes de admitir limite.
       </p>
 
-      <!-- ComparaêÂ§êÂ£o bom vs ruim -->
+      <!-- Comparação bom vs ruim -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-          <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Plano confiante que chuta</h4>
+          <h4 class="font-bold text-red-400 mb-4">✗ Plano confiante que chuta</h4>
           <div class="bg-dark-800/50 rounded-lg p-4 text-sm text-neutral-300 space-y-2">
             <div>1. Criar middleware em <code class="text-red-400">src/middleware/rate.ts</code></div>
             <div>2. Usar <code class="text-red-400">express-rate-limit</code></div>
             <div>3. Configurar 100 req/min</div>
             <div>4. Aplicar globalmente</div>
           </div>
-          <p class="text-xs text-neutral-500 mt-3">Problema: seu projeto usa Fastify, nêÂ£o Express. E o limite devia ser por rota. Vai descobrir no passo 4.</p>
+          <p class="text-xs text-neutral-500 mt-3">Problema: seu projeto usa Fastify, não Express. E o limite devia ser por rota. Vai descobrir no passo 4.</p>
         </div>
         <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-          <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Plano que admite incerteza</h4>
+          <h4 class="font-bold text-emerald-400 mb-4">✓ Plano que admite incerteza</h4>
           <div class="bg-dark-800/50 rounded-lg p-4 text-sm text-neutral-300 space-y-2">
             <div class="text-emerald-400 text-xs font-semibold mb-1">Antes de propor passos, tenho perguntas:</div>
-            <div>ê¢â¬Â¢ VocêÂª usa Fastify ou Express? Vi fastify/plugin no package.json</div>
-            <div>ê¢â¬Â¢ Rate limit por rota ou global?</div>
-            <div>ê¢â¬Â¢ Redis estêÂ¡ disponêÂ­vel em dev tambêÂ©m?</div>
+            <div>• Você usa Fastify ou Express? Vi fastify/plugin no package.json</div>
+            <div>• Rate limit por rota ou global?</div>
+            <div>• Redis está disponível em dev também?</div>
           </div>
-          <p class="text-xs text-emerald-400 mt-3">ê¢â â Respondeu ê¢â â Claude gera plano correto na primeira.</p>
+          <p class="text-xs text-emerald-400 mt-3">→ Respondeu → Claude gera plano correto na primeira.</p>
         </div>
       </div>
 
       <!-- Box conceito -->
       <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span>Incentivo via CLAUDE.md</h3>
+        <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🧠</span>Incentivo via CLAUDE.md</h3>
         <p class="text-neutral-300 text-sm leading-relaxed mb-3">
           Coloque uma linha como esta no seu CLAUDE.md:
         </p>
         <div class="bg-dark-900 rounded-lg p-3 font-mono text-xs text-blue-400 border border-dark-700">
-          &gt; Em plan mode, prefira perguntar quando houver ambiguidade a assumir. Listar perguntas antes do plano êÂ© encorajado.
+          &gt; Em plan mode, prefira perguntar quando houver ambiguidade a assumir. Listar perguntas antes do plano é encorajado.
         </div>
-        <p class="text-neutral-400 text-xs mt-3">Isso calibra o Claude para o comportamento que vocêÂª quer ê¢â¬â sem precisar pedir toda vez.</p>
+        <p class="text-neutral-400 text-xs mt-3">Isso calibra o Claude para o comportamento que você quer — sem precisar pedir toda vez.</p>
       </div>
 
       <!-- Tabela tipos de incerteza -->
@@ -441,9 +412,9 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
             </thead>
             <tbody class="divide-y divide-dark-600">
               <tr><td class="px-4 py-3 font-semibold">Stack</td><td class="px-4 py-3 text-neutral-400">ORM? Framework HTTP?</td><td class="px-4 py-3 text-red-400 font-mono">refactor inteiro</td></tr>
-              <tr><td class="px-4 py-3 font-semibold">ConvenêÂ§êÂ£o</td><td class="px-4 py-3 text-neutral-400">camelCase ou snake?</td><td class="px-4 py-3 text-amber-400 font-mono">find & replace</td></tr>
-              <tr><td class="px-4 py-3 font-semibold">Escopo</td><td class="px-4 py-3 text-neutral-400">Mobile tambêÂ©m?</td><td class="px-4 py-3 text-red-400 font-mono">dobra o trabalho</td></tr>
-              <tr><td class="px-4 py-3 font-semibold">SeguranêÂ§a</td><td class="px-4 py-3 text-neutral-400">Tokens em cookie ou header?</td><td class="px-4 py-3 text-red-400 font-mono">revisêÂ£o completa</td></tr>
+              <tr><td class="px-4 py-3 font-semibold">Convenção</td><td class="px-4 py-3 text-neutral-400">camelCase ou snake?</td><td class="px-4 py-3 text-amber-400 font-mono">find & replace</td></tr>
+              <tr><td class="px-4 py-3 font-semibold">Escopo</td><td class="px-4 py-3 text-neutral-400">Mobile também?</td><td class="px-4 py-3 text-red-400 font-mono">dobra o trabalho</td></tr>
+              <tr><td class="px-4 py-3 font-semibold">Segurança</td><td class="px-4 py-3 text-neutral-400">Tokens em cookie ou header?</td><td class="px-4 py-3 text-red-400 font-mono">revisão completa</td></tr>
               <tr><td class="px-4 py-3 font-semibold">Performance</td><td class="px-4 py-3 text-neutral-400">Cache agressivo ou conservador?</td><td class="px-4 py-3 text-amber-400 font-mono">ajuste de config</td></tr>
             </tbody>
           </table>
@@ -455,42 +426,42 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
     <section id="topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ Planos pequenos: 3ê¢â¬â5 passos</h2>
+        <h2 class="text-2xl font-bold">📐 Planos pequenos: 3–5 passos</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Se seu "plano" tem 10 passos, vocêÂª nêÂ£o fez um plano ê¢â¬â fez um <strong class="text-blue-400">projeto</strong>. Projetos precisam de etapas com handoff. Planos cabem em 3ê¢â¬â5 passos executêÂ¡veis numa sessêÂ£o.
+        Se seu "plano" tem 10 passos, você não fez um plano — fez um <strong class="text-blue-400">projeto</strong>. Projetos precisam de etapas com handoff. Planos cabem em 3–5 passos executáveis numa sessão.
       </p>
 
-      <!-- ComparaêÂ§êÂ£o de tamanhos -->
+      <!-- Comparação de tamanhos -->
       <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-        <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wider mb-5">Tamanho do plano ê¢â¬â regras de bolso</h3>
+        <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wider mb-5">Tamanho do plano — regras de bolso</h3>
         <div class="space-y-3">
           <div class="flex items-center gap-4 bg-emerald-500/10 rounded-lg p-4 border-l-4 border-emerald-500">
             <div class="text-3xl font-bold text-emerald-400 w-12 text-center">3</div>
             <div class="flex-1">
               <div class="font-semibold text-emerald-400 text-sm">Ideal</div>
-              <div class="text-xs text-neutral-400">Bug fix, feature pequena, refactor pontual. Fecha em 1 sessêÂ£o.</div>
+              <div class="text-xs text-neutral-400">Bug fix, feature pequena, refactor pontual. Fecha em 1 sessão.</div>
             </div>
           </div>
           <div class="flex items-center gap-4 bg-blue-500/10 rounded-lg p-4 border-l-4 border-blue-500">
             <div class="text-3xl font-bold text-blue-400 w-12 text-center">5</div>
             <div class="flex-1">
-              <div class="font-semibold text-blue-400 text-sm">MêÂ¡ximo saudêÂ¡vel</div>
-              <div class="text-xs text-neutral-400">Feature de tamanho mêÂ©dio. SessêÂ£o cheia, mas cabe.</div>
+              <div class="font-semibold text-blue-400 text-sm">Máximo saudável</div>
+              <div class="text-xs text-neutral-400">Feature de tamanho médio. Sessão cheia, mas cabe.</div>
             </div>
           </div>
           <div class="flex items-center gap-4 bg-amber-500/10 rounded-lg p-4 border-l-4 border-amber-500">
             <div class="text-3xl font-bold text-amber-400 w-12 text-center">7</div>
             <div class="flex-1">
               <div class="font-semibold text-amber-400 text-sm">Vira projeto</div>
-              <div class="text-xs text-neutral-400">Tem que quebrar em 2 sessêÂµes com handoff entre elas.</div>
+              <div class="text-xs text-neutral-400">Tem que quebrar em 2 sessões com handoff entre elas.</div>
             </div>
           </div>
           <div class="flex items-center gap-4 bg-red-500/10 rounded-lg p-4 border-l-4 border-red-500">
             <div class="text-3xl font-bold text-red-400 w-12 text-center">10+</div>
             <div class="flex-1">
-              <div class="font-semibold text-red-400 text-sm">Quebra obrigatêÂ³ria</div>
+              <div class="font-semibold text-red-400 text-sm">Quebra obrigatória</div>
               <div class="text-xs text-neutral-400">Vai estourar contexto ou context rot antes de acabar.</div>
             </div>
           </div>
@@ -500,7 +471,7 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
       <!-- Exemplo antes/depois -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-          <h4 class="font-bold text-red-400 mb-3">ê¢Åâ Plano inchado (9 passos)</h4>
+          <h4 class="font-bold text-red-400 mb-3">✗ Plano inchado (9 passos)</h4>
           <div class="space-y-1 text-xs text-neutral-400 font-mono">
             <div>1. Criar migration</div>
             <div>2. Criar model</div>
@@ -512,30 +483,30 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
             <div>8. Adicionar validation</div>
             <div>9. Adicionar testes</div>
           </div>
-          <p class="text-xs text-neutral-500 mt-3">Parece completo mas nêÂ£o cabe numa sessêÂ£o. AtêÂ© o passo 5, contexto jêÂ¡ estêÂ¡ saturado.</p>
+          <p class="text-xs text-neutral-500 mt-3">Parece completo mas não cabe numa sessão. Até o passo 5, contexto já está saturado.</p>
         </div>
         <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-          <h4 class="font-bold text-emerald-400 mb-3">ê¢Åâ Plano enxuto (3+3 passos)</h4>
-          <div class="text-xs text-emerald-400 font-semibold mb-2">SessêÂ£o A (data layer)</div>
+          <h4 class="font-bold text-emerald-400 mb-3">✓ Plano enxuto (3+3 passos)</h4>
+          <div class="text-xs text-emerald-400 font-semibold mb-2">Sessão A (data layer)</div>
           <div class="space-y-1 text-xs text-neutral-400 font-mono mb-3">
             <div>1. Migration + model</div>
             <div>2. Repository</div>
             <div>3. Testes do repository</div>
           </div>
-          <div class="text-xs text-emerald-400 font-semibold mb-2">SessêÂ£o B (HTTP layer) ê¢â¬â handoff</div>
+          <div class="text-xs text-emerald-400 font-semibold mb-2">Sessão B (HTTP layer) — handoff</div>
           <div class="space-y-1 text-xs text-neutral-400 font-mono">
             <div>1. Service + DTOs</div>
             <div>2. Controller + rotas</div>
-            <div>3. Testes de integraêÂ§êÂ£o</div>
+            <div>3. Testes de integração</div>
           </div>
         </div>
       </div>
 
       <!-- Dica -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê¢Åâê¯Â¸Â</span>Quando Claude sugerir 8+ passos</h3>
+        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">✂️</span>Quando Claude sugerir 8+ passos</h3>
         <p class="text-neutral-300 text-sm leading-relaxed">
-          Responda: <em>"ok, qual êÂ© o MVP dentro disso? Vamos fechar o primeiro bloco de 3 passos, depois conversamos para o segundo."</em> VocêÂª acabou de transformar um projeto em duas sessêÂµes ê¢â¬â e garantiu que cada uma termine.
+          Responda: <em>"ok, qual é o MVP dentro disso? Vamos fechar o primeiro bloco de 3 passos, depois conversamos para o segundo."</em> Você acabou de transformar um projeto em duas sessões — e garantiu que cada uma termine.
         </p>
       </div>
     </section>
@@ -544,85 +515,85 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
     <section id="topico-6" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ââ Revisar plano antes de aceitar</h2>
+        <h2 class="text-2xl font-bold">🔄 Revisar plano antes de aceitar</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Plano apresentado ê¢â°Â  plano aprovado. Esta êÂ© a etapa mais barata de corrigir ê¢â¬â <strong class="text-blue-400">antes do primeiro Edit</strong>, vocêÂª ainda gastou poucos tokens e zero linhas de cêÂ³digo.
+        Plano apresentado ≠ plano aprovado. Esta é a etapa mais barata de corrigir — <strong class="text-blue-400">antes do primeiro Edit</strong>, você ainda gastou poucos tokens e zero linhas de código.
       </p>
 
-      <!-- Checklist de revisêÂ£o -->
+      <!-- Checklist de revisão -->
       <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
         <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wider mb-5">Checklist mental antes de aprovar</h3>
         <div class="space-y-2.5">
           <label class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3 hover:bg-dark-700 transition-colors cursor-pointer">
             <input type="checkbox" class="mt-0.5 w-4 h-4 accent-blue-500">
-            <div class="text-sm"><strong class="text-blue-400">Objetivo bate?</strong><span class="text-neutral-400"> ê¢â¬â O plano endereêÂ§a o que eu pedi, nem mais nem menos?</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Objetivo bate?</strong><span class="text-neutral-400"> — O plano endereça o que eu pedi, nem mais nem menos?</span></div>
           </label>
           <label class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3 hover:bg-dark-700 transition-colors cursor-pointer">
             <input type="checkbox" class="mt-0.5 w-4 h-4 accent-blue-500">
-            <div class="text-sm"><strong class="text-blue-400">Ordem faz sentido?</strong><span class="text-neutral-400"> ê¢â¬â Cada passo libera o seguinte?</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Ordem faz sentido?</strong><span class="text-neutral-400"> — Cada passo libera o seguinte?</span></div>
           </label>
           <label class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3 hover:bg-dark-700 transition-colors cursor-pointer">
             <input type="checkbox" class="mt-0.5 w-4 h-4 accent-blue-500">
-            <div class="text-sm"><strong class="text-blue-400">Cada passo êÂ© especêÂ­fico?</strong><span class="text-neutral-400"> ê¢â¬â Ou hêÂ¡ vaguezas tipo "ajustar conforme necessêÂ¡rio"?</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Cada passo é específico?</strong><span class="text-neutral-400"> — Ou há vaguezas tipo "ajustar conforme necessário"?</span></div>
           </label>
           <label class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3 hover:bg-dark-700 transition-colors cursor-pointer">
             <input type="checkbox" class="mt-0.5 w-4 h-4 accent-blue-500">
-            <div class="text-sm"><strong class="text-blue-400">Escolhas têÂ©cnicas corretas?</strong><span class="text-neutral-400"> ê¢â¬â Bibliotecas, padrêÂµes, estruturas alinhados com o projeto?</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Escolhas técnicas corretas?</strong><span class="text-neutral-400"> — Bibliotecas, padrões, estruturas alinhados com o projeto?</span></div>
           </label>
           <label class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3 hover:bg-dark-700 transition-colors cursor-pointer">
             <input type="checkbox" class="mt-0.5 w-4 h-4 accent-blue-500">
-            <div class="text-sm"><strong class="text-blue-400">Cabe em 3ê¢â¬â5 passos?</strong><span class="text-neutral-400"> ê¢â¬â Ou inflou? Se inflou, qual o MVP?</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Cabe em 3–5 passos?</strong><span class="text-neutral-400"> — Ou inflou? Se inflou, qual o MVP?</span></div>
           </label>
           <label class="flex items-start gap-3 bg-dark-700/50 rounded-lg p-3 hover:bg-dark-700 transition-colors cursor-pointer">
             <input type="checkbox" class="mt-0.5 w-4 h-4 accent-blue-500">
-            <div class="text-sm"><strong class="text-blue-400">Existem suposiêÂ§êÂµes escondidas?</strong><span class="text-neutral-400"> ê¢â¬â Claude assumiu algo que eu nêÂ£o validei?</span></div>
+            <div class="text-sm"><strong class="text-blue-400">Existem suposições escondidas?</strong><span class="text-neutral-400"> — Claude assumiu algo que eu não validei?</span></div>
           </label>
         </div>
       </div>
 
-      <!-- Frases êÂºteis -->
+      <!-- Frases úteis -->
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÂ¬</span>Frases que refinam sem reescrever tudo</h3>
+        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">💬</span>Frases que refinam sem reescrever tudo</h3>
         <div class="space-y-2.5 text-sm">
           <div class="bg-dark-800/50 rounded-lg p-3 font-mono text-blue-400 text-xs">
-            "refina passo 2 ê¢â¬â detalhe qual arquivo, qual funêÂ§êÂ£o"
+            "refina passo 2 — detalhe qual arquivo, qual função"
           </div>
           <div class="bg-dark-800/50 rounded-lg p-3 font-mono text-blue-400 text-xs">
             "inverta 3 e 4, faz mais sentido"
           </div>
           <div class="bg-dark-800/50 rounded-lg p-3 font-mono text-blue-400 text-xs">
-            "tire o passo 5, fora do escopo dessa sessêÂ£o"
+            "tire o passo 5, fora do escopo dessa sessão"
           </div>
           <div class="bg-dark-800/50 rounded-lg p-3 font-mono text-blue-400 text-xs">
             "no passo 1, use zod em vez de joi"
           </div>
           <div class="bg-dark-800/50 rounded-lg p-3 font-mono text-blue-400 text-xs">
-            "o passo 2 estêÂ¡ vago, especifique o arquivo"
+            "o passo 2 está vago, especifique o arquivo"
           </div>
         </div>
-        <p class="text-xs text-neutral-500 mt-4">EdiêÂ§êÂµes cirêÂºrgicas preservam o resto do plano. Mais barato que pedir "faêÂ§a tudo de novo".</p>
+        <p class="text-xs text-neutral-500 mt-4">Edições cirúrgicas preservam o resto do plano. Mais barato que pedir "faça tudo de novo".</p>
       </div>
 
       <!-- Fazer vs evitar -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-          <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ RevisêÂ£o ativa</h4>
+          <h4 class="font-bold text-emerald-400 mb-4">✓ Revisão ativa</h4>
           <ul class="space-y-2.5 text-sm text-neutral-300">
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Leia cada passo completo</span></li>
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Desafie suposiêÂ§êÂµes nomeadas</span></li>
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Refine passo a passo</span></li>
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>SêÂ³ aprove quando estiver limpo</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Leia cada passo completo</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Desafie suposições nomeadas</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Refine passo a passo</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Só aprove quando estiver limpo</span></li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-          <h4 class="font-bold text-red-400 mb-4">ê¢Åâ AprovaêÂ§êÂ£o no automêÂ¡tico</h4>
+          <h4 class="font-bold text-red-400 mb-4">✗ Aprovação no automático</h4>
           <ul class="space-y-2.5 text-sm text-neutral-300">
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"ok, pode fazer"</span></li>
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Saltar o passo vago "e o que mais for necessêÂ¡rio"</span></li>
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Aceitar plano de 12 passos</span></li>
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Ignorar sinal de alerta ("talvez", "se eu entendi")</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"ok, pode fazer"</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Saltar o passo vago "e o que mais for necessário"</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Aceitar plano de 12 passos</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Ignorar sinal de alerta ("talvez", "se eu entendi")</span></li>
           </ul>
         </div>
       </div>
@@ -631,23 +602,23 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
     <!-- RESUMO -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸ââ¹</span>Resumo do MêÂ³dulo</h2>
+        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span>Resumo do Módulo</h2>
         <div class="space-y-4 mb-8">
-          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Plan mode êÂ© oficial</strong><span class="text-neutral-400"> ê¢â¬â Shift+Tab ou <code class="text-blue-400">/plan</code>, sêÂ³ read-only</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Template de 4 linhas</strong><span class="text-neutral-400"> ê¢â¬â modo, objetivo, contexto, tamanho</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Plano bom evita retrabalho</strong><span class="text-neutral-400"> ê¢â¬â ~6êâ de economia em exemplo real</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Pergunte antes de executar</strong><span class="text-neutral-400"> ê¢â¬â incerteza admitida &gt; suposiêÂ§êÂ£o silenciosa</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">3ê¢â¬â5 passos, nêÂ£o 10</strong><span class="text-neutral-400"> ê¢â¬â se maior, êÂ© projeto e vai para 2 sessêÂµes</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Revise antes de aprovar</strong><span class="text-neutral-400"> ê¢â¬â checklist de 6 perguntas</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Plan mode é oficial</strong><span class="text-neutral-400"> — Shift+Tab ou <code class="text-blue-400">/plan</code>, só read-only</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Template de 4 linhas</strong><span class="text-neutral-400"> — modo, objetivo, contexto, tamanho</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Plano bom evita retrabalho</strong><span class="text-neutral-400"> — ~6× de economia em exemplo real</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Pergunte antes de executar</strong><span class="text-neutral-400"> — incerteza admitida &gt; suposição silenciosa</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">3–5 passos, não 10</strong><span class="text-neutral-400"> — se maior, é projeto e vai para 2 sessões</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Revise antes de aprovar</strong><span class="text-neutral-400"> — checklist de 6 perguntas</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-blue-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
-          <p class="text-neutral-300">2.2 ê¢â¬â ê°Å¸Â§Â± Trabalhe em Blocos</p>
-          <p class="text-sm text-neutral-400 mt-1">Como fatiar a execuêÂ§êÂ£o em unidades curtas, com checkpoints entre cada uma.</p>
+          <h3 class="font-semibold text-blue-400 mb-2">Próximo módulo:</h3>
+          <p class="text-neutral-300">2.2 — 🧱 Trabalhe em Blocos</p>
+          <p class="text-sm text-neutral-400 mt-1">Como fatiar a execução em unidades curtas, com checkpoints entre cada uma.</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para Trilha</a>
-          <a href="modulo-2-2.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrêÂ³ximo: Trabalhe em Blocos ê¢â â</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Voltar para Trilha</a>
+          <a href="modulo-2-2.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Próximo: Trabalhe em Blocos →</a>
         </div>
       </div>
     </section>
@@ -656,7 +627,7 @@ Antes de tocar em cêÂ³digo, me proponha um plano em no mêÂ¡ximo 5 pass
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>ê°Å¸Â§Â  Mestre em Contexto e Tokens ê¢â¬â ARCKHÉ AI ê¢â¬Â¢ 2026</p>
+      <p>🧠 Mestre em Contexto e Tokens — ARCKHÉ AI.CLUB • 2026</p>
     </div>
   </footer>
 

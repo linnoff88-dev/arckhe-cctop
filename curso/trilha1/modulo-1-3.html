@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>1.3 Context Rot | Mestre em Contexto e Tokens</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
@@ -45,44 +44,16 @@
     html:not(.dark) .bg-emerald-900\/40 { background-color: rgba(5, 150, 105, 0.1); }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.35); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -91,16 +62,16 @@
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Contexto e Tokens</span>
+            <span class="text-2xl">🧠</span><span class="font-bold text-lg hidden sm:inline">Contexto e Tokens</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-cctop" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Rotina</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Handoff</span></a>
-          <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">AvanêÂ§ado</span></a>
+          <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avançado</span></a>
           <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Exemplos</span></a>
           <a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Expert</span></a>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
@@ -114,21 +85,21 @@
 
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-emerald-400">InêÂ­cio</a><span>/</span>
+      <a href="../../index.html" class="hover:text-emerald-400">Início</a><span>/</span>
       <a href="index.html" class="hover:text-emerald-400">Trilha 1</a><span>/</span>
-      <span class="text-emerald-400">MêÂ³dulo 1.3</span>
+      <span class="text-emerald-400">Módulo 1.3</span>
     </div>
   </nav>
 
   <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MêâDULO 1.3</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Ââ Context Rot ê¢â¬â O Apodrecimento</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">A qualidade do modelo cai antes do limite da janela. NêÂ£o êÂ© opiniêÂ£o ê¢â¬â êÂ© dado medido em 18 modelos frontier. Aprenda os sintomas, as causas, e como se defender.</p>
+      <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÓDULO 1.3</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">🍂 Context Rot — O Apodrecimento</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">A qualidade do modelo cai antes do limite da janela. Não é opinião — é dado medido em 18 modelos frontier. Aprenda os sintomas, as causas, e como se defender.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">25</div><div class="text-xs text-neutral-400">Minutos</div></div>
-        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+        <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Básico</div><div class="text-xs text-neutral-400">Nível</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Teoria</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
     </div>
@@ -140,16 +111,16 @@
     <section id="topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold">ê°Å¸Â§Âª A pesquisa da Chroma</h2>
+        <h2 class="text-2xl font-bold">🧪 A pesquisa da Chroma</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Em 2025, a Chroma Research publicou um estudo formal: <strong class="text-emerald-400">"Context Rot: How Increasing Input Tokens Impacts LLM Performance"</strong>. Testaram 18 LLMs frontier ê¢â¬â incluindo Claude Opus 4 ê¢â¬â e descobriram degradaêÂ§êÂ£o mensurêÂ¡vel e consistente conforme o contexto cresce.
+        Em 2025, a Chroma Research publicou um estudo formal: <strong class="text-emerald-400">"Context Rot: How Increasing Input Tokens Impacts LLM Performance"</strong>. Testaram 18 LLMs frontier — incluindo Claude Opus 4 — e descobriram degradação mensurável e consistente conforme o contexto cresce.
       </p>
 
       <!-- Card da pesquisa -->
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÅ </span>O que a Chroma mediu</h3>
+        <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">📊</span>O que a Chroma mediu</h3>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center mb-4">
           <div class="bg-dark-800/50 rounded-lg p-4">
             <div class="text-3xl font-bold text-blue-400">18</div>
@@ -161,20 +132,20 @@
           </div>
           <div class="bg-dark-800/50 rounded-lg p-4">
             <div class="text-3xl font-bold text-blue-400">100%</div>
-            <div class="text-xs text-neutral-400 mt-1">apresentaram<br>degradaêÂ§êÂ£o</div>
+            <div class="text-xs text-neutral-400 mt-1">apresentaram<br>degradação</div>
           </div>
         </div>
         <p class="text-sm text-neutral-300 leading-relaxed">
-          Resultado central: <strong>nenhum modelo mantêÂ©m qualidade uniforme ao longo da janela</strong>. Performance cai progressivamente muito antes do limite mêÂ¡ximo, mesmo em modelos com 1M de contexto.
+          Resultado central: <strong>nenhum modelo mantém qualidade uniforme ao longo da janela</strong>. Performance cai progressivamente muito antes do limite máximo, mesmo em modelos com 1M de contexto.
         </p>
         <p class="text-xs text-neutral-500 mt-4">Fonte: trychroma.com/research/context-rot (2025)</p>
       </div>
 
-      <!-- AtribuiêÂ§êÂ£o correta -->
+      <!-- Atribuição correta -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ</span>CrêÂ©dito onde êÂ© devido</h3>
+        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">📝</span>Crédito onde é devido</h3>
         <p class="text-neutral-300 text-sm leading-relaxed">
-          O termo <strong>"context rot"</strong> êÂ© da Chroma, nêÂ£o da Anthropic. A Anthropic descreve o mesmo fenêÂ´meno com outras palavras ("instructions from early in the conversation can get lost"), mas nêÂ£o usa esse termo na documentaêÂ§êÂ£o oficial. O fenêÂ´meno êÂ© real; o rêÂ³tulo êÂ© da comunidade.
+          O termo <strong>"context rot"</strong> é da Chroma, não da Anthropic. A Anthropic descreve o mesmo fenômeno com outras palavras ("instructions from early in the conversation can get lost"), mas não usa esse termo na documentação oficial. O fenômeno é real; o rótulo é da comunidade.
         </p>
       </div>
     </section>
@@ -183,53 +154,53 @@
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold">ê°Å¸Å¡Â¨ Os 5 sintomas clêÂ¡ssicos</h2>
+        <h2 class="text-2xl font-bold">🚨 Os 5 sintomas clássicos</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Como vocêÂª sabe que a sessêÂ£o estêÂ¡ apodrecendo? Estes sêÂ£o os sinais em ordem de gravidade. Se reconhecer <strong class="text-red-400">um ou mais</strong>, pare ê¢â¬â nêÂ£o empurre.
+        Como você sabe que a sessão está apodrecendo? Estes são os sinais em ordem de gravidade. Se reconhecer <strong class="text-red-400">um ou mais</strong>, pare — não empurre.
       </p>
 
       <div class="space-y-4 mb-6">
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 border-l-4 border-l-yellow-500">
           <div class="flex items-start gap-4">
-            <span class="text-3xl">ê°Å¸âÂ</span>
+            <span class="text-3xl">🔁</span>
             <div class="flex-1">
-              <h4 class="font-bold text-yellow-400 mb-1">1. RepetiêÂ§êÂ£o</h4>
-              <p class="text-sm text-neutral-400 mb-2">O modelo refaz um passo que jêÂ¡ foi concluêÂ­do, ou repete uma sugestêÂ£o que jêÂ¡ deu.</p>
-              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> "Vou criar o arquivo config.js..." quando o arquivo jêÂ¡ foi criado hêÂ¡ 5 turnos.</p>
+              <h4 class="font-bold text-yellow-400 mb-1">1. Repetição</h4>
+              <p class="text-sm text-neutral-400 mb-2">O modelo refaz um passo que já foi concluído, ou repete uma sugestão que já deu.</p>
+              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> "Vou criar o arquivo config.js..." quando o arquivo já foi criado há 5 turnos.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 border-l-4 border-l-orange-500">
           <div class="flex items-start gap-4">
-            <span class="text-3xl">ê°Å¸Â¤â</span>
+            <span class="text-3xl">🤔</span>
             <div class="flex-1">
               <h4 class="font-bold text-orange-400 mb-1">2. Esquecimento</h4>
-              <p class="text-sm text-neutral-400 mb-2">Ignora uma decisêÂ£o ou restriêÂ§êÂ£o que vocêÂª deu mais cedo na conversa.</p>
-              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> VocêÂª disse "nêÂ£o use TypeScript" no turno 3; no turno 15 o modelo adiciona types.</p>
+              <p class="text-sm text-neutral-400 mb-2">Ignora uma decisão ou restrição que você deu mais cedo na conversa.</p>
+              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> Você disse "não use TypeScript" no turno 3; no turno 15 o modelo adiciona types.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 border-l-4 border-l-red-500">
           <div class="flex items-start gap-4">
-            <span class="text-3xl">ê¢â âê¯Â¸Â</span>
+            <span class="text-3xl">↔️</span>
             <div class="flex-1">
-              <h4 class="font-bold text-red-400 mb-1">3. ContradiêÂ§êÂ£o</h4>
-              <p class="text-sm text-neutral-400 mb-2">Afirma algo que contradiz direta e explicitamente o que disse antes ê¢â¬â sem admitir o conflito.</p>
-              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> "Este mêÂ©todo êÂ© thread-safe" quando turnos antes disse o oposto sobre o mesmo mêÂ©todo.</p>
+              <h4 class="font-bold text-red-400 mb-1">3. Contradição</h4>
+              <p class="text-sm text-neutral-400 mb-2">Afirma algo que contradiz direta e explicitamente o que disse antes — sem admitir o conflito.</p>
+              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> "Este método é thread-safe" quando turnos antes disse o oposto sobre o mesmo método.</p>
             </div>
           </div>
         </div>
 
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 border-l-4 border-l-rose-500">
           <div class="flex items-start gap-4">
-            <span class="text-3xl">ê°Å¸Å½Â¯</span>
+            <span class="text-3xl">🎯</span>
             <div class="flex-1">
-              <h4 class="font-bold text-rose-400 mb-1">4. DecisêÂµes ruins</h4>
-              <p class="text-sm text-neutral-400 mb-2">ComeêÂ§a a escolher as opêÂ§êÂµes piores entre alternativas claras. Perde o "gosto" têÂ©cnico.</p>
+              <h4 class="font-bold text-rose-400 mb-1">4. Decisões ruins</h4>
+              <p class="text-sm text-neutral-400 mb-2">Começa a escolher as opções piores entre alternativas claras. Perde o "gosto" técnico.</p>
               <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> Sugere copy-paste onde antes recomendaria refactor.</p>
             </div>
           </div>
@@ -237,20 +208,20 @@
 
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 border-l-4 border-l-purple-500">
           <div class="flex items-start gap-4">
-            <span class="text-3xl">ê°Å¸Å½Â­</span>
+            <span class="text-3xl">🎭</span>
             <div class="flex-1">
               <h4 class="font-bold text-purple-400 mb-1">5. Tom quebrado</h4>
               <p class="text-sm text-neutral-400 mb-2">Muda de estilo sem aviso. Fica vago, excessivamente longo, ou defensivo.</p>
-              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> ComeêÂ§a a explicar bêÂ¡sico quando antes ia direto ao ponto.</p>
+              <p class="text-xs text-neutral-500"><strong class="text-neutral-300">Exemplo:</strong> Começa a explicar básico quando antes ia direto ao ponto.</p>
             </div>
           </div>
         </div>
       </div>
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span>Regra êÂºnica</h3>
+        <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span>Regra única</h3>
         <p class="text-neutral-300 leading-relaxed text-sm">
-          Se ver <strong>qualquer um</strong> destes sintomas: <strong class="text-red-400">pare imediatamente</strong>. NêÂ£o tente "consertar" o output com mais instruêÂ§êÂµes. O problema nêÂ£o êÂ© o êÂºltimo prompt ê¢â¬â êÂ© o contexto inteiro.
+          Se ver <strong>qualquer um</strong> destes sintomas: <strong class="text-red-400">pare imediatamente</strong>. Não tente "consertar" o output com mais instruções. O problema não é o último prompt — é o contexto inteiro.
         </p>
       </div>
     </section>
@@ -259,48 +230,48 @@
     <section id="topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ââ° Por que cai antes do limite</h2>
+        <h2 class="text-2xl font-bold">📉 Por que cai antes do limite</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Entender o <strong class="text-emerald-400">mecanismo</strong> ajuda a explicar por que o problema êÂ© estrutural ê¢â¬â nêÂ£o "Claude preguiêÂ§oso" ê¢â¬â e justifica as defesas que o curso ensina.
+        Entender o <strong class="text-emerald-400">mecanismo</strong> ajuda a explicar por que o problema é estrutural — não "Claude preguiçoso" — e justifica as defesas que o curso ensina.
       </p>
 
-      <!-- TrêÂªs causas -->
+      <!-- Três causas -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-          <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl font-bold mb-3">ê°Å¸Å½Â¯</div>
-          <h4 class="font-bold mb-2">AtenêÂ§êÂ£o diluêÂ­da</h4>
-          <p class="text-xs text-neutral-400">Transformers distribuem atenêÂ§êÂ£o por todos os tokens. Mais tokens = cada um recebe menos peso relativo.</p>
+          <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl font-bold mb-3">🎯</div>
+          <h4 class="font-bold mb-2">Atenção diluída</h4>
+          <p class="text-xs text-neutral-400">Transformers distribuem atenção por todos os tokens. Mais tokens = cada um recebe menos peso relativo.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-          <div class="w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl font-bold mb-3">ê°Å¸âÂ</div>
-          <h4 class="font-bold mb-2">ViêÂ©s de posiêÂ§êÂ£o</h4>
-          <p class="text-xs text-neutral-400">Tokens prêÂ³ximos do fim recebem atenêÂ§êÂ£o desproporcional. InstruêÂ§êÂµes iniciais "afundam" no meio.</p>
+          <div class="w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl font-bold mb-3">📍</div>
+          <h4 class="font-bold mb-2">Viés de posição</h4>
+          <p class="text-xs text-neutral-400">Tokens próximos do fim recebem atenção desproporcional. Instruções iniciais "afundam" no meio.</p>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-          <div class="w-10 h-10 rounded-lg bg-rose-500/20 text-rose-400 flex items-center justify-center text-xl font-bold mb-3">ê°Å¸ÅÅ </div>
-          <h4 class="font-bold mb-2">RuêÂ­do acumulado</h4>
-          <p class="text-xs text-neutral-400">Cada tentativa errada, cada desvio, cada correêÂ§êÂ£o ê¢â¬â tudo vira contexto competindo pela atenêÂ§êÂ£o.</p>
+          <div class="w-10 h-10 rounded-lg bg-rose-500/20 text-rose-400 flex items-center justify-center text-xl font-bold mb-3">🌊</div>
+          <h4 class="font-bold mb-2">Ruído acumulado</h4>
+          <p class="text-xs text-neutral-400">Cada tentativa errada, cada desvio, cada correção — tudo vira contexto competindo pela atenção.</p>
         </div>
       </div>
 
       <!-- Box conceito -->
       <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span>Analogia</h3>
+        <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">🧠</span>Analogia</h3>
         <p class="text-neutral-300 leading-relaxed mb-3">
-          Imagine pedir algo a alguêÂ©m lendo um livro em voz alta. Nas primeiras pêÂ¡ginas êÂ© fêÂ¡cil se lembrar. Na pêÂ¡gina 300, com mais 299 pêÂ¡ginas para manter em mente, o leitor confunde detalhes, esquece nomes, mistura capêÂ­tulos.
+          Imagine pedir algo a alguém lendo um livro em voz alta. Nas primeiras páginas é fácil se lembrar. Na página 300, com mais 299 páginas para manter em mente, o leitor confunde detalhes, esquece nomes, mistura capítulos.
         </p>
         <p class="text-neutral-300 leading-relaxed">
-          O transformer nêÂ£o "cansa" ê¢â¬â mas funciona com restriêÂ§êÂµes similares de atenêÂ§êÂ£o distribuêÂ­da.
+          O transformer não "cansa" — mas funciona com restrições similares de atenção distribuída.
         </p>
       </div>
 
-      <!-- Dica prêÂ¡tica -->
+      <!-- Dica prática -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span>Por isso o CLAUDE.md funciona</h3>
+        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span>Por isso o CLAUDE.md funciona</h3>
         <p class="text-neutral-300 text-sm leading-relaxed">
-          A Anthropic recomenda colocar regras persistentes no <strong>CLAUDE.md</strong> (nêÂ£o na conversa) exatamente por isso: o CLAUDE.md êÂ© re-injetado apêÂ³s compaction e fica em posiêÂ§êÂ£o estêÂ¡vel. InstruêÂ§êÂµes soltas na conversa somem na poeira.
+          A Anthropic recomenda colocar regras persistentes no <strong>CLAUDE.md</strong> (não na conversa) exatamente por isso: o CLAUDE.md é re-injetado após compaction e fica em posição estável. Instruções soltas na conversa somem na poeira.
         </p>
       </div>
     </section>
@@ -309,11 +280,11 @@
     <section id="topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âºÂ ê¯Â¸Â Detectar em tempo real</h2>
+        <h2 class="text-2xl font-bold">🛠️ Detectar em tempo real</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        PrevenêÂ§êÂ£o &gt; remediaêÂ§êÂ£o. Estes sêÂ£o 3 rituais curtos que te avisam <strong class="text-emerald-400">antes do colapso</strong>.
+        Prevenção &gt; remediação. Estes são 3 rituais curtos que te avisam <strong class="text-emerald-400">antes do colapso</strong>.
       </p>
 
       <!-- Ritual 1 -->
@@ -322,11 +293,11 @@
           <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg font-bold">1</div>
           <div class="flex-1">
             <h4 class="font-bold text-emerald-400 mb-2">Check de 10 em 10 turnos</h4>
-            <p class="text-sm text-neutral-400 mb-3">A cada ~10 mensagens, peêÂ§a:</p>
+            <p class="text-sm text-neutral-400 mb-3">A cada ~10 mensagens, peça:</p>
             <div class="bg-dark-900 rounded-lg p-3 font-mono text-xs text-emerald-400 mb-3">
-              Resuma em 2 linhas: qual êÂ© o objetivo atual e em que passo estamos?
+              Resuma em 2 linhas: qual é o objetivo atual e em que passo estamos?
             </div>
-            <p class="text-xs text-neutral-500">Se a resposta divergir do que vocêÂª lembra, êÂ© sinal de rot ê¢â¬â reset cedo.</p>
+            <p class="text-xs text-neutral-500">Se a resposta divergir do que você lembra, é sinal de rot — reset cedo.</p>
           </div>
         </div>
       </div>
@@ -339,12 +310,12 @@
             <h4 class="font-bold text-blue-400 mb-2">Use <code class="text-blue-400 bg-dark-700 px-2 py-0.5 rounded">/context</code> regularmente</h4>
             <p class="text-sm text-neutral-400 mb-3">O comando oficial mostra:</p>
             <ul class="text-xs text-neutral-400 space-y-1 mb-3">
-              <li>ê¢â¬Â¢ Mapa visual em grade colorida do consumo</li>
-              <li>ê¢â¬Â¢ SugestêÂµes de otimizaêÂ§êÂ£o para tools com muito uso</li>
-              <li>ê¢â¬Â¢ Alertas de "memory bloat"</li>
-              <li>ê¢â¬Â¢ Avisos de capacidade</li>
+              <li>• Mapa visual em grade colorida do consumo</li>
+              <li>• Sugestões de otimização para tools com muito uso</li>
+              <li>• Alertas de "memory bloat"</li>
+              <li>• Avisos de capacidade</li>
             </ul>
-            <p class="text-xs text-neutral-500">Use quando perceber qualquer lentidêÂ£o ou acima de 50% da janela.</p>
+            <p class="text-xs text-neutral-500">Use quando perceber qualquer lentidão ou acima de 50% da janela.</p>
           </div>
         </div>
       </div>
@@ -354,14 +325,14 @@
         <div class="flex items-start gap-4">
           <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center text-lg font-bold">3</div>
           <div class="flex-1">
-            <h4 class="font-bold text-purple-400 mb-2">Observe o seu prêÂ³prio desconforto</h4>
-            <p class="text-sm text-neutral-400 mb-3">Se vocêÂª se pegar:</p>
+            <h4 class="font-bold text-purple-400 mb-2">Observe o seu próprio desconforto</h4>
+            <p class="text-sm text-neutral-400 mb-3">Se você se pegar:</p>
             <ul class="text-xs text-neutral-400 space-y-1 mb-3">
-              <li>ê¢â¬Â¢ Re-explicando algo pela terceira vez</li>
-              <li>ê¢â¬Â¢ Frustrado com a resposta</li>
-              <li>ê¢â¬Â¢ Corrigindo "detalhezinhos" a cada turno</li>
+              <li>• Re-explicando algo pela terceira vez</li>
+              <li>• Frustrado com a resposta</li>
+              <li>• Corrigindo "detalhezinhos" a cada turno</li>
             </ul>
-            <p class="text-xs text-neutral-500">ê¢â â NêÂ£o êÂ© o Claude. êâ° o contexto. <strong class="text-purple-400">Reset.</strong></p>
+            <p class="text-xs text-neutral-500">→ Não é o Claude. É o contexto. <strong class="text-purple-400">Reset.</strong></p>
           </div>
         </div>
       </div>
@@ -371,11 +342,11 @@
     <section id="topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ââ O que fazer quando acontece</h2>
+        <h2 class="text-2xl font-bold">🔄 O que fazer quando acontece</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        TrêÂªs ferramentas oficiais, em ordem crescente de intervenêÂ§êÂ£o. Use a <strong class="text-emerald-400">menos drêÂ¡stica</strong> que resolva.
+        Três ferramentas oficiais, em ordem crescente de intervenção. Use a <strong class="text-emerald-400">menos drástica</strong> que resolva.
       </p>
 
       <!-- Fluxograma -->
@@ -390,9 +361,9 @@
                 <code class="text-emerald-400 font-bold text-xs">/compact</code>
               </div>
               <div class="flex-1">
-                <h4 class="font-bold text-emerald-400 mb-1">Mais leve ê¢â¬â resume mantendo sessêÂ£o</h4>
-                <p class="text-sm text-neutral-400 mb-2">Condensa histêÂ³rico em resumo, libera espaêÂ§o, preserva contexto. Ideal quando o trabalho estêÂ¡ bom mas estêÂ¡ ficando longo.</p>
-                <div class="bg-dark-900 rounded-md p-2 font-mono text-xs text-emerald-400">/compact foco em decisêÂµes de arquitetura</div>
+                <h4 class="font-bold text-emerald-400 mb-1">Mais leve — resume mantendo sessão</h4>
+                <p class="text-sm text-neutral-400 mb-2">Condensa histórico em resumo, libera espaço, preserva contexto. Ideal quando o trabalho está bom mas está ficando longo.</p>
+                <div class="bg-dark-900 rounded-md p-2 font-mono text-xs text-emerald-400">/compact foco em decisões de arquitetura</div>
               </div>
             </div>
           </div>
@@ -404,8 +375,8 @@
                 <code class="text-amber-400 font-bold text-xs">/rewind</code>
               </div>
               <div class="flex-1">
-                <h4 class="font-bold text-amber-400 mb-1">MêÂ©dio ê¢â¬â voltar no tempo</h4>
-                <p class="text-sm text-neutral-400 mb-2">Retorna a conversa E os arquivos a um ponto anterior. Ideal quando uma tentativa deu ruim e quer recomeêÂ§ar daquele ponto.</p>
+                <h4 class="font-bold text-amber-400 mb-1">Médio — voltar no tempo</h4>
+                <p class="text-sm text-neutral-400 mb-2">Retorna a conversa E os arquivos a um ponto anterior. Ideal quando uma tentativa deu ruim e quer recomeçar daquele ponto.</p>
                 <p class="text-xs text-neutral-500">Alias: <code class="text-amber-400">/checkpoint</code>, <code class="text-amber-400">/undo</code></p>
               </div>
             </div>
@@ -418,8 +389,8 @@
                 <code class="text-rose-400 font-bold text-xs">/clear</code>
               </div>
               <div class="flex-1">
-                <h4 class="font-bold text-rose-400 mb-1">Mais drêÂ¡stico ê¢â¬â reset total</h4>
-                <p class="text-sm text-neutral-400 mb-2">ComeêÂ§a sessêÂ£o nova e vazia. SessêÂ£o anterior fica acessêÂ­vel via <code class="text-rose-400">/resume</code>. Use com handoff estruturado.</p>
+                <h4 class="font-bold text-rose-400 mb-1">Mais drástico — reset total</h4>
+                <p class="text-sm text-neutral-400 mb-2">Começa sessão nova e vazia. Sessão anterior fica acessível via <code class="text-rose-400">/resume</code>. Use com handoff estruturado.</p>
                 <p class="text-xs text-neutral-500">Alias: <code class="text-rose-400">/reset</code>, <code class="text-rose-400">/new</code></p>
               </div>
             </div>
@@ -428,18 +399,18 @@
       </div>
 
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span>DecisêÂ£o rêÂ¡pida</h3>
+        <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🎯</span>Decisão rápida</h3>
         <ul class="space-y-2 text-sm text-neutral-300">
-          <li><strong class="text-emerald-400">/compact</strong> ê¢â â sessêÂ£o boa, sêÂ³ grande demais</li>
-          <li><strong class="text-amber-400">/rewind</strong> ê¢â â erro pontual, quer voltar</li>
-          <li><strong class="text-rose-400">/clear</strong> ê¢â â contexto "infectado", precisa recomeêÂ§ar</li>
+          <li><strong class="text-emerald-400">/compact</strong> → sessão boa, só grande demais</li>
+          <li><strong class="text-amber-400">/rewind</strong> → erro pontual, quer voltar</li>
+          <li><strong class="text-rose-400">/clear</strong> → contexto "infectado", precisa recomeçar</li>
         </ul>
       </div>
 
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ¡</span>Trilha 2 destrincha cada um</h3>
+        <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📚</span>Trilha 2 destrincha cada um</h3>
         <p class="text-neutral-300 text-sm">
-          Na prêÂ³xima trilha, cada comando ganha um têÂ³pico com exemplos, variaêÂ§êÂµes e quando evitar. Por ora, basta saber que eles existem ê¢â¬â e escolher o menos drêÂ¡stico que resolva.
+          Na próxima trilha, cada comando ganha um tópico com exemplos, variações e quando evitar. Por ora, basta saber que eles existem — e escolher o menos drástico que resolva.
         </p>
       </div>
     </section>
@@ -448,31 +419,31 @@
     <section id="topico-6" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
-        <h2 class="text-2xl font-bold">ê°Å¸Ââ  A melhor defesa ê¢â¬â ciclos curtos</h2>
+        <h2 class="text-2xl font-bold">🏆 A melhor defesa — ciclos curtos</h2>
       </div>
 
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        A melhor forma de lidar com context rot êÂ© <strong class="text-emerald-400">nêÂ£o deixar acontecer</strong>. Isso se faz com uma rotina: ciclos curtos de trabalho, resumos frequentes, reset preventivo.
+        A melhor forma de lidar com context rot é <strong class="text-emerald-400">não deixar acontecer</strong>. Isso se faz com uma rotina: ciclos curtos de trabalho, resumos frequentes, reset preventivo.
       </p>
 
-      <!-- ComparaêÂ§êÂ£o reativo vs proativo -->
+      <!-- Comparação reativo vs proativo -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-          <h4 class="font-bold text-red-400 mb-4">ê¢ÂÅ Abordagem reativa</h4>
+          <h4 class="font-bold text-red-400 mb-4">❌ Abordagem reativa</h4>
           <ul class="space-y-2 text-sm text-neutral-300">
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Empurra a sessêÂ£o atêÂ© dar problema</span></li>
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Luta com o modelo quando ele confunde</span></li>
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢â¬Â¢</span><span>SêÂ³ limpa quando a qualidade despenca</span></li>
-            <li class="flex items-start space-x-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Resultado: retrabalho e custo alto</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">•</span><span>Empurra a sessão até dar problema</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">•</span><span>Luta com o modelo quando ele confunde</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">•</span><span>Só limpa quando a qualidade despenca</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">•</span><span>Resultado: retrabalho e custo alto</span></li>
           </ul>
         </div>
         <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-          <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Abordagem proativa</h4>
+          <h4 class="font-bold text-emerald-400 mb-4">✓ Abordagem proativa</h4>
           <ul class="space-y-2 text-sm text-neutral-300">
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span>Trabalha em blocos de 20ê¢â¬â30 turnos</span></li>
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span>Resume antes do problema aparecer</span></li>
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span>Reseta com handoff estruturado</span></li>
-            <li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢â¬Â¢</span><span>Resultado: qualidade constante, custo baixo</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">•</span><span>Trabalha em blocos de 20–30 turnos</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">•</span><span>Resume antes do problema aparecer</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">•</span><span>Reseta com handoff estruturado</span></li>
+            <li class="flex items-start space-x-2"><span class="text-emerald-400">•</span><span>Resultado: qualidade constante, custo baixo</span></li>
           </ul>
         </div>
       </div>
@@ -481,19 +452,19 @@
       <div class="bg-gradient-to-br from-primary/10 via-dark-800 to-dark-800 rounded-xl border border-primary/40 p-8 text-center mb-6">
         <div class="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Regra de ouro</div>
         <p class="text-2xl sm:text-3xl font-bold leading-tight mb-3">
-          Contexto nêÂ£o êÂ© memêÂ³ria ê¢â¬â êÂ© <span class="text-primary">carga</span>.
+          Contexto não é memória — é <span class="text-primary">carga</span>.
         </p>
-        <p class="text-neutral-400 text-sm">VocêÂª nêÂ£o perde ao limpar. VocêÂª ganha performance.</p>
+        <p class="text-neutral-400 text-sm">Você não perde ao limpar. Você ganha performance.</p>
       </div>
 
       <!-- Preview T2 -->
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å¡â¬</span>O que vem a seguir (Trilha 2)</h3>
-        <p class="text-neutral-300 text-sm mb-3">Na <strong>Trilha 2 ê¢â¬â Rotina PrêÂ¡tica</strong>, vocêÂª vai aprender:</p>
+        <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🚀</span>O que vem a seguir (Trilha 2)</h3>
+        <p class="text-neutral-300 text-sm mb-3">Na <strong>Trilha 2 — Rotina Prática</strong>, você vai aprender:</p>
         <ul class="space-y-1.5 text-sm text-neutral-400">
-          <li>ê¢â â Como abrir toda sessêÂ£o com um bom plano (plan mode)</li>
-          <li>ê¢â â Trabalhar em blocos: um passo por vez, checkpoint entre</li>
-          <li>ê¢â â Usar <code class="text-blue-400 bg-dark-700 px-1.5 py-0.5 rounded">/clear</code>, <code class="text-blue-400 bg-dark-700 px-1.5 py-0.5 rounded">/rewind</code>, <code class="text-blue-400 bg-dark-700 px-1.5 py-0.5 rounded">/compact</code> com confianêÂ§a</li>
+          <li>→ Como abrir toda sessão com um bom plano (plan mode)</li>
+          <li>→ Trabalhar em blocos: um passo por vez, checkpoint entre</li>
+          <li>→ Usar <code class="text-blue-400 bg-dark-700 px-1.5 py-0.5 rounded">/clear</code>, <code class="text-blue-400 bg-dark-700 px-1.5 py-0.5 rounded">/rewind</code>, <code class="text-blue-400 bg-dark-700 px-1.5 py-0.5 rounded">/compact</code> com confiança</li>
         </ul>
       </div>
     </section>
@@ -501,23 +472,23 @@
     <!-- RESUMO -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸ââ¹</span>Resumo do MêÂ³dulo</h2>
+        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span>Resumo do Módulo</h2>
         <div class="space-y-4 mb-8">
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Context rot êÂ© medido</strong><span class="text-neutral-400"> ê¢â¬â Chroma 2025, 18 modelos, todos degradam</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">5 sintomas clêÂ¡ssicos</strong><span class="text-neutral-400"> ê¢â¬â repetiêÂ§êÂ£o, esquecimento, contradiêÂ§êÂ£o, decisêÂµes ruins, tom</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Causas estruturais</strong><span class="text-neutral-400"> ê¢â¬â atenêÂ§êÂ£o diluêÂ­da, viêÂ©s de posiêÂ§êÂ£o, ruêÂ­do</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">3 rituais de detecêÂ§êÂ£o</strong><span class="text-neutral-400"> ê¢â¬â check de 10 em 10, <code class="text-emerald-400">/context</code>, desconforto</span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">3 ferramentas oficiais</strong><span class="text-neutral-400"> ê¢â¬â <code class="text-emerald-400">/compact</code> ê¢â â <code class="text-amber-400">/rewind</code> ê¢â â <code class="text-rose-400">/clear</code></span></div></div>
-          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Ciclos curtos sêÂ£o a defesa</strong><span class="text-neutral-400"> ê¢â¬â proativo, nêÂ£o reativo</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Context rot é medido</strong><span class="text-neutral-400"> — Chroma 2025, 18 modelos, todos degradam</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">5 sintomas clássicos</strong><span class="text-neutral-400"> — repetição, esquecimento, contradição, decisões ruins, tom</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Causas estruturais</strong><span class="text-neutral-400"> — atenção diluída, viés de posição, ruído</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">3 rituais de detecção</strong><span class="text-neutral-400"> — check de 10 em 10, <code class="text-emerald-400">/context</code>, desconforto</span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">3 ferramentas oficiais</strong><span class="text-neutral-400"> — <code class="text-emerald-400">/compact</code> → <code class="text-amber-400">/rewind</code> → <code class="text-rose-400">/clear</code></span></div></div>
+          <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Ciclos curtos são a defesa</strong><span class="text-neutral-400"> — proativo, não reativo</span></div></div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-emerald-400 mb-2">PrêÂ³xima trilha:</h3>
-          <p class="text-neutral-300">T2 ê¢â¬â ê¢Å¡â¢ê¯Â¸Â Rotina PrêÂ¡tica</p>
-          <p class="text-sm text-neutral-400 mt-1">A teoria acabou. Agora êÂ© sobre o hêÂ¡bito diêÂ¡rio que corta custos pela metade.</p>
+          <h3 class="font-semibold text-emerald-400 mb-2">Próxima trilha:</h3>
+          <p class="text-neutral-300">T2 — ⚙️ Rotina Prática</p>
+          <p class="text-sm text-neutral-400 mt-1">A teoria acabou. Agora é sobre o hábito diário que corta custos pela metade.</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="modulo-1-2.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â MêÂ³dulo Anterior</a>
-          <a href="../trilha2/index.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Trilha 2: Rotina PrêÂ¡tica ê¢â â</a>
+          <a href="modulo-1-2.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo Anterior</a>
+          <a href="../trilha2/index.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Trilha 2: Rotina Prática →</a>
         </div>
       </div>
     </section>
@@ -526,7 +497,7 @@
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>ê°Å¸Â§Â  Mestre em Contexto e Tokens ê¢â¬â ARCKHÉ AI ê¢â¬Â¢ 2026</p>
+      <p>🧠 Mestre em Contexto e Tokens — ARCKHÉ AI.CLUB • 2026</p>
     </div>
   </footer>
 
